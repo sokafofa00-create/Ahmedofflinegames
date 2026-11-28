@@ -1,6 +1,6 @@
 precision mediump float;
 
-// Plato setup
+// Ahmedofflinegames setup
 varying vec4 vAttrColor;
 uniform vec4 uGlobalTint;
 // uniform vec2 uResolution;

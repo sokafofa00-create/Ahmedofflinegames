@@ -7,7 +7,7 @@
 	"width": 110.83,
 	"height": 203.97,
 	"images": "./images/",
-	"audio": "/Volumes/MACOY SSD/PLATO /POOL/fireworks/spine"
+	"audio": "/Volumes/MACOY SSD/AHMEDOFFLINEGAMES /POOL/fireworks/spine"
 },
 "bones": [
 	{ "name": "root" },
@@ -508,7 +508,7 @@
 	{ "name": "trail_fireworks3", "parent": "trail_CTRL", "scaleX": 0.01, "scaleY": 0.01 },
 	{ "name": "trail_fireworks4", "parent": "trail_CTRL", "scaleX": 0.01, "scaleY": 0.01 },
 	{
-		"name": "plato_logo_1",
+		"name": "ahmedofflinegames_logo_1",
 		"parent": "root",
 		"x": -4.18,
 		"y": 33.27,
@@ -516,15 +516,15 @@
 		"scaleY": 0.01,
 		"color": "009cffff"
 	},
-	{ "name": "box", "parent": "plato_logo_1", "color": "009cffff" },
+	{ "name": "box", "parent": "ahmedofflinegames_logo_1", "color": "009cffff" },
 	{ "name": "bone", "parent": "box", "x": 28.15, "y": -19.06, "color": "009cffff" },
 	{ "name": "bone2", "parent": "box", "x": -26.12, "y": -19.06, "color": "009cffff" },
-	{ "name": "bone3", "parent": "plato_logo_1", "x": 1.64, "y": 22.21, "color": "009cffff" },
-	{ "name": "pocket_star1", "parent": "plato_logo_1", "color": "009cffff" },
-	{ "name": "pocket_star2", "parent": "plato_logo_1", "color": "009cffff" },
-	{ "name": "pocket_fireworks", "parent": "plato_logo_1", "color": "009cffff" },
+	{ "name": "bone3", "parent": "ahmedofflinegames_logo_1", "x": 1.64, "y": 22.21, "color": "009cffff" },
+	{ "name": "pocket_star1", "parent": "ahmedofflinegames_logo_1", "color": "009cffff" },
+	{ "name": "pocket_star2", "parent": "ahmedofflinegames_logo_1", "color": "009cffff" },
+	{ "name": "pocket_fireworks", "parent": "ahmedofflinegames_logo_1", "color": "009cffff" },
 	{
-		"name": "plato_logo_2",
+		"name": "ahmedofflinegames_logo_2",
 		"parent": "root",
 		"x": -38.7,
 		"y": 38.35,
@@ -532,13 +532,13 @@
 		"scaleY": 0.01,
 		"color": "009cffff"
 	},
-	{ "name": "box2", "parent": "plato_logo_2", "color": "009cffff" },
+	{ "name": "box2", "parent": "ahmedofflinegames_logo_2", "color": "009cffff" },
 	{ "name": "bone4", "parent": "box2", "x": 28.15, "y": -19.06, "color": "009cffff" },
 	{ "name": "bone5", "parent": "box2", "x": -26.12, "y": -19.06, "color": "009cffff" },
-	{ "name": "bone6", "parent": "plato_logo_2", "x": 1.64, "y": 22.21, "color": "009cffff" },
-	{ "name": "pocket_star3", "parent": "plato_logo_2", "color": "009cffff" },
-	{ "name": "pocket_star4", "parent": "plato_logo_2", "color": "009cffff" },
-	{ "name": "pocket_fireworks2", "parent": "plato_logo_2", "color": "009cffff" },
+	{ "name": "bone6", "parent": "ahmedofflinegames_logo_2", "x": 1.64, "y": 22.21, "color": "009cffff" },
+	{ "name": "pocket_star3", "parent": "ahmedofflinegames_logo_2", "color": "009cffff" },
+	{ "name": "pocket_star4", "parent": "ahmedofflinegames_logo_2", "color": "009cffff" },
+	{ "name": "pocket_fireworks2", "parent": "ahmedofflinegames_logo_2", "color": "009cffff" },
 	{ "name": "fx_dark_cloud", "parent": "root", "scaleX": 0.01, "scaleY": 0.01, "color": "434343ff" }
 ],
 "slots": [
@@ -17616,7 +17616,7 @@
 					{ "time": 0.9333, "x": 0.648, "y": 0.648 }
 				]
 			},
-			"plato_logo_1": {
+			"ahmedofflinegames_logo_1": {
 				"rotate": [
 					{ "time": 0.2333 },
 					{ "time": 0.5667, "value": -3.8 }
@@ -17776,7 +17776,7 @@
 					{ "time": 0.8333, "x": 1.527, "y": 1.527 }
 				]
 			},
-			"plato_logo_2": {
+			"ahmedofflinegames_logo_2": {
 				"rotate": [
 					{ "time": 0.2333, "value": 10.37 }
 				],

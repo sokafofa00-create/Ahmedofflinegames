@@ -1,6 +1,6 @@
-# Plato Game Assets
+# Ahmedofflinegames Game Assets
 
-Full asset dumps for three Plato games. Each folder contains the static package (unzipped from games-prod.platocdn.com) plus all dynamic assets from game-assets-prod.platocdn.com. Every dynamic file was SHA-1 verified against the package's __assets.json manifest.
+Full asset dumps for three Ahmedofflinegames games. Each folder contains the static package (unzipped from games-prod.ahmedofflinegamescdn.com) plus all dynamic assets from game-assets-prod.ahmedofflinegamescdn.com. Every dynamic file was SHA-1 verified against the package's __assets.json manifest.
 
 | Game | Game ID | Revision hash | Download date |
 | --- | --- | --- | --- |

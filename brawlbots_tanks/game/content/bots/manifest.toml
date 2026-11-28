@@ -76,6 +76,6 @@ uri = "~/content/bots/eldritch/source.toml"
 [[roster]]
 name = "CAT-APULT"
 # Sku must be UNIQUE (the bot roster is keyed by sku). 1012 is its premium release sku.
-# It is auto-unlocked in dev builds for testing (see TSMainPanel spine lock: !plato.is_develop).
+# It is auto-unlocked in dev builds for testing (see TSMainPanel spine lock: !ahmedofflinegames.is_develop).
 sku = 1012
 uri = "~/content/bots/catapult/source.toml"

@@ -1,6 +1,6 @@
-# وصف المستودع: مجلد `ACC` لبيانات تطبيق Plato للأندرويد
+# وصف المستودع: مجلد `ACC` لبيانات تطبيق Ahmedofflinegames للأندرويد
 
-مرحباً. يحتوي هذا المستودع على مجلد باسم `ACC`، وهو عبارة عن تفريغ كامل لبيانات بيئة التشغيل المحلية الخاصة بتطبيق Plato للأندرويد (المستخرجة من مسار `/data/data/com.plato.android/`).
+مرحباً. يحتوي هذا المستودع على مجلد باسم `ACC`، وهو عبارة عن تفريغ كامل لبيانات بيئة التشغيل المحلية الخاصة بتطبيق Ahmedofflinegames للأندرويد (المستخرجة من مسار `/data/data/com.ahmedofflinegames.android/`).
 
 المطلوب هو فهم بنية هذا المجلد واستيعاب محتوياته وبيانات الاتصال والسيرفرات الموضحة أدناه للتعامل مع ملفاته برمجياً.
 
@@ -39,22 +39,22 @@
 ### 3. ملف روابط ونقاط نهاية الخوادم الرسمية (`environment.xml`)
 
 - سيرفر الألعاب وملفات CDN:
-  `https://games-prod.platocdn.com`
+  `https://games-prod.ahmedofflinegamescdn.com`
 - سيرفر الوسائط وملفات الأصول الحركية:
-  `https://game-assets-prod.platocdn.com`
+  `https://game-assets-prod.ahmedofflinegamescdn.com`
 - سيرفرات المصادقة والمتجر الداخلي:
-  - `https://platoapp.com/in-app/auth`
-  - `https://platoapp.com/in-app/shop`
-  - البوابة العامة: `https://open.platoapp.com`
+  - `https://ahmedofflinegamesapp.com/in-app/auth`
+  - `https://ahmedofflinegamesapp.com/in-app/shop`
+  - البوابة العامة: `https://open.ahmedofflinegamesapp.com`
 - سيرفرات الصور الشخصية:
-  - تحميل: `https://profile-prod.platocdn.com`
-  - رفع: `https://mediaproxy-prod.platocorp.com/profile_picture/`
+  - تحميل: `https://profile-prod.ahmedofflinegamescdn.com`
+  - رفع: `https://mediaproxy-prod.ahmedofflinegamescorp.com/profile_picture/`
 - سيرفر تقارير ومراقبة العميل:
-  `https://clientmonitor-prod.platocorp.com/report`
+  `https://clientmonitor-prod.ahmedofflinegamescorp.com/report`
 
 ### 4. ملفات إضافية هامة
 
-- `b.xml`: يحوي إعدادات إصدار التطبيق الداخلي (`PlatoInternalVersionKey = 54`) واللغة والمنطقة (`US`).
+- `b.xml`: يحوي إعدادات إصدار التطبيق الداخلي (`AhmedofflinegamesInternalVersionKey = 54`) واللغة والمنطقة (`US`).
 - `FriendManagerPreferences.xml`: تفضيلات مزامنة وإدارة جهات الاتصال.
 - `groupsPref.xml` و `BlockedUsers.xml`: إعدادات المجموعات وقائمة المحظورين.
 
@@ -75,7 +75,7 @@
 
 ### 2. قواعد بيانات مساعدة
 
-- `plato_data`: إعدادات الكاش ومزامنة البيانات المؤقتة.
+- `ahmedofflinegames_data`: إعدادات الكاش ومزامنة البيانات المؤقتة.
 - `buffered_logs.db`: سجلات وتفاصيل العمليات غير المتزامنة.
 - `downloader`: سجل تنزيل الحزم والملفات.
 

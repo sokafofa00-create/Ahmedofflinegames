@@ -6,5 +6,5 @@
     <string name="PREFERRED_LANGUAGE_REGION_KEY">US</string>
     <boolean name="groupsList" value="false" />
     <boolean name="homeEvents" value="true" />
-    <int name="PlatoInternalVersionKey" value="54" />
+    <int name="AhmedofflinegamesInternalVersionKey" value="54" />
 </map>

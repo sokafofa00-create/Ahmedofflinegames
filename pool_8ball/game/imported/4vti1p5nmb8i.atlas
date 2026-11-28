@@ -54,12 +54,12 @@ rotate:90
 heart_shroom_head
 bounds:331,57,50,28
 rotate:90
-plato_box1
+ahmedofflinegames_box1
 bounds:121,297,97,108
 rotate:90
-plato_box2
+ahmedofflinegames_box2
 bounds:2,298,117,96
-plato_box3
+ahmedofflinegames_box3
 bounds:231,314,80,120
 offsets:0,0,81,120
 rotate:90

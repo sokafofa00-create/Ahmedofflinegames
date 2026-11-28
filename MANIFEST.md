@@ -1,9 +1,9 @@
-# Plato 7.9.1 (com.plato.android)
+# Ahmedofflinegames 7.9.1 (com.ahmedofflinegames.android)
 
 Contents of the 12 APKs inside the Uptodown XAPK, unpacked one folder per APK.
 
-- Source page: https://plato.en.uptodown.com/android
-- XAPK file: plato-7.9.1.xapk, 282575523 bytes
+- Source page: https://ahmedofflinegames.en.uptodown.com/android
+- XAPK file: ahmedofflinegames-7.9.1.xapk, 282575523 bytes
 - XAPK sha256: 5bd80fe1a3186daa47deec2008d7363e53e092e6aafc9308c6498270d5d7b49f
 
 ## APK files (original, before unpacking)
@@ -11,7 +11,7 @@ Contents of the 12 APKs inside the Uptodown XAPK, unpacked one folder per APK.
 | APK | bytes | sha256 |
 | --- | --- | --- |
 | assetPackIap.apk | 195895594 | 591322f45433c05417a1fd89f48453333aaf2ab3ac8cfc45156da4cc36782541 |
-| com.plato.android.apk | 51674755 | 8241e304480af82e1de6fe1213c8629e553b1d3ffc9f63fa7565b72f32a30d30 |
+| com.ahmedofflinegames.android.apk | 51674755 | 8241e304480af82e1de6fe1213c8629e553b1d3ffc9f63fa7565b72f32a30d30 |
 | config.arm64_v8a.apk | 20788732 | c6bcd542ff49ef05228ddfedf702a4209d454df9032220a254657361e0118f64 |
 | config.armeabi_v7a.apk | 17872414 | 09dd341d15b909addcff09a50d6255a00aaf63eb30cac697c66a55e4423bbd80 |
 | config.hdpi.apk | 1223414 | d0fd663d39078a060cff7489b8436774c2780954ba81418c50ddebd931ef17f5 |

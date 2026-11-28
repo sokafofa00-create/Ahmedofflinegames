@@ -6465,22 +6465,22 @@ SHA1-Digest: jw826ZmywCQtNqtzNZaXKefGw08=
 Name: assets/iap/badges/iap_badge_piranha_type_54x54.webp
 SHA1-Digest: Bmcrlu4K6tLj/SpORXal490PQV4=
 
-Name: assets/iap/badges/iap_badge_platoacademy2.webp
+Name: assets/iap/badges/iap_badge_ahmedofflinegamesacademy2.webp
 SHA1-Digest: Zi31nim18KB5E/GVOIfEMEq2ZK8=
 
-Name: assets/iap/badges/iap_badge_platoacademy2_54x54.webp
+Name: assets/iap/badges/iap_badge_ahmedofflinegamesacademy2_54x54.webp
 SHA1-Digest: taLUfqRdeWYE1twWe6xjpKHUmos=
 
-Name: assets/iap/badges/iap_badge_platochain.webp
+Name: assets/iap/badges/iap_badge_ahmedofflinegameschain.webp
 SHA1-Digest: 4dStSOzIO8ba+5erKRH4d40tb6c=
 
-Name: assets/iap/badges/iap_badge_platochain_54x54.webp
+Name: assets/iap/badges/iap_badge_ahmedofflinegameschain_54x54.webp
 SHA1-Digest: yV1DhdYdM09eqFymxoRdtaQWCZs=
 
-Name: assets/iap/badges/iap_badge_platolighter.webp
+Name: assets/iap/badges/iap_badge_ahmedofflinegameslighter.webp
 SHA1-Digest: 5iv4qttWCOe/sXT5ZwepEuHkbIc=
 
-Name: assets/iap/badges/iap_badge_platolighter_54x54.webp
+Name: assets/iap/badges/iap_badge_ahmedofflinegameslighter_54x54.webp
 SHA1-Digest: 8+fw5iwLnF8SUDTzGHXAxaALFuc=
 
 Name: assets/iap/badges/iap_badge_pokeme.webp
@@ -10920,22 +10920,22 @@ SHA1-Digest: 4NFe4XRpMiOK2dlnDil33T8eYKE=
 Name: assets/iap/banners/iap_banner_pizzatime.webp
 SHA1-Digest: 9J3p4/kQoZKSqElJyCCEbARlEQw=
 
-Name: assets/iap/banners/iap_banner_platogpt2.webp
+Name: assets/iap/banners/iap_banner_ahmedofflinegamesgpt2.webp
 SHA1-Digest: gTHtI4/0TPy935fn7Gjmf2qy+TA=
 
-Name: assets/iap/banners/iap_banner_platogpt_asset2.webp
+Name: assets/iap/banners/iap_banner_ahmedofflinegamesgpt_asset2.webp
 SHA1-Digest: qiNkAALcOoeSyrlfDQecBOJ+Evw=
 
-Name: assets/iap/banners/iap_banner_platopalooza.webp
+Name: assets/iap/banners/iap_banner_ahmedofflinegamespalooza.webp
 SHA1-Digest: b3BzN8i1MctiCvJjh8TnjjxaQF0=
 
-Name: assets/iap/banners/iap_banner_platopalooza_asset.webp
+Name: assets/iap/banners/iap_banner_ahmedofflinegamespalooza_asset.webp
 SHA1-Digest: Dw12VksshGbnpW2nO5gDLNtcO54=
 
-Name: assets/iap/banners/iap_banner_platoverseportal.webp
+Name: assets/iap/banners/iap_banner_ahmedofflinegamesverseportal.webp
 SHA1-Digest: SWeMwONlvjtIrex9GE52jt1mxxM=
 
-Name: assets/iap/banners/iap_banner_platoverseportal_asset.webp
+Name: assets/iap/banners/iap_banner_ahmedofflinegamesverseportal_asset.webp
 SHA1-Digest: nCWQovEs3ibkjklbUliN5cHoO0k=
 
 Name: assets/iap/banners/iap_banner_popcornflick.webp
@@ -16177,31 +16177,31 @@ Name: assets/iap/banners_v2/single_frame/iap_banner_plastichearts_anim
  .webp
 SHA1-Digest: HRG9N4Xyq1/Py0im14YhRV9BdHE=
 
-Name: assets/iap/banners_v2/single_frame/iap_banner_plato5th_asset.web
+Name: assets/iap/banners_v2/single_frame/iap_banner_ahmedofflinegames5th_asset.web
  p
 SHA1-Digest: 6wYxvSHGpDoIvh5sAKXEq+8R/ho=
 
-Name: assets/iap/banners_v2/single_frame/iap_banner_platocup_asset.web
+Name: assets/iap/banners_v2/single_frame/iap_banner_ahmedofflinegamescup_asset.web
  p
 SHA1-Digest: YCpmFXShx7xKULr5pRa964kL4zU=
 
-Name: assets/iap/banners_v2/single_frame/iap_banner_platofoto2_anim.we
+Name: assets/iap/banners_v2/single_frame/iap_banner_ahmedofflinegamesfoto2_anim.we
  bp
 SHA1-Digest: RdhuaezLMIIStk7x6ImgqHZH1Gs=
 
-Name: assets/iap/banners_v2/single_frame/iap_banner_platogpt_asset2.we
+Name: assets/iap/banners_v2/single_frame/iap_banner_ahmedofflinegamesgpt_asset2.we
  bp
 SHA1-Digest: qiNkAALcOoeSyrlfDQecBOJ+Evw=
 
-Name: assets/iap/banners_v2/single_frame/iap_banner_platoniclove_anim.
+Name: assets/iap/banners_v2/single_frame/iap_banner_ahmedofflinegamesniclove_anim.
  webp
 SHA1-Digest: PUBPiV1MlaHM+XFWsWwuz0BAHUM=
 
-Name: assets/iap/banners_v2/single_frame/iap_banner_platopalooza_asset
+Name: assets/iap/banners_v2/single_frame/iap_banner_ahmedofflinegamespalooza_asset
  .webp
 SHA1-Digest: Dw12VksshGbnpW2nO5gDLNtcO54=
 
-Name: assets/iap/banners_v2/single_frame/iap_banner_platoverseportal_a
+Name: assets/iap/banners_v2/single_frame/iap_banner_ahmedofflinegamesverseportal_a
  sset.webp
 SHA1-Digest: nCWQovEs3ibkjklbUliN5cHoO0k=
 
@@ -18265,7 +18265,7 @@ Name: assets/iap/banners_v2/single_frame/iap_banner_windchime_anim3.we
  bp
 SHA1-Digest: cOmDSXzAHlL4fyil8oBSiyGdU3E=
 
-Name: assets/iap/banners_v2/single_frame/iap_banner_windloplato95_asse
+Name: assets/iap/banners_v2/single_frame/iap_banner_windloahmedofflinegames95_asse
  t.webp
 SHA1-Digest: aRBdFxEQUBcH9eGb7bZLMs3CwzE=
 
@@ -18455,7 +18455,7 @@ Name: assets/iap/banners_v2/single_frame/iap_banner_zodiacsky_asset.we
  bp
 SHA1-Digest: 2uWfWEYCBfIrOlwvgbMruPk3TVQ=
 
-Name: assets/iap/banners_v2/single_frame/iap_platocookie_asset_1.webp
+Name: assets/iap/banners_v2/single_frame/iap_ahmedofflinegamescookie_asset_1.webp
 SHA1-Digest: 5kSQVRDzk0FOf84WPtj2fEn9Xvc=
 
 Name: assets/iap/bubbles/iap_barcelona_item.webp
@@ -19292,10 +19292,10 @@ SHA1-Digest: cuYrrDkMGVDB0WwjKNHiWs9sMPo=
 Name: assets/iap/bubbles/iap_bubble_pinknyabus_54x54.webp
 SHA1-Digest: vmO1bfwtZVu80lp6iVkF7yeViFM=
 
-Name: assets/iap/bubbles/iap_bubble_platoarcade.webp
+Name: assets/iap/bubbles/iap_bubble_ahmedofflinegamesarcade.webp
 SHA1-Digest: FKgeEWmVpMkpn2mPEA6H988OmCQ=
 
-Name: assets/iap/bubbles/iap_bubble_platoarcade_54x54.webp
+Name: assets/iap/bubbles/iap_bubble_ahmedofflinegamesarcade_54x54.webp
 SHA1-Digest: bz9JDvCYt7/0gWYzFddVxvZRH0M=
 
 Name: assets/iap/bubbles/iap_bubble_pool.webp
@@ -19940,10 +19940,10 @@ SHA1-Digest: G8v9Tx/1bl3uUJpiKBAgOC/3Qvs=
 Name: assets/iap/bubbles/iap_outlaw_item_54x54.webp
 SHA1-Digest: n7GwvfB4Y/NPHTWTXk78z8ctGc8=
 
-Name: assets/iap/bubbles/iap_platopalooza_item.webp
+Name: assets/iap/bubbles/iap_ahmedofflinegamespalooza_item.webp
 SHA1-Digest: piN0a5SFl4nmLnT+FZ4LPRPVse4=
 
-Name: assets/iap/bubbles/iap_platopalooza_item_54x54.webp
+Name: assets/iap/bubbles/iap_ahmedofflinegamespalooza_item_54x54.webp
 SHA1-Digest: LZymgMmJjc7J8uhkhfsQLdvQ7bw=
 
 Name: assets/iap/bubbles/iap_popstar_item.webp
@@ -20369,37 +20369,37 @@ SHA1-Digest: MPzf1Qd27TQVtkdGyZ+N814M6vI=
 Name: assets/iap/bundles/iap_bundle_plantprofile.webp
 SHA1-Digest: ut8MbcXWt52zlQwT+1LpYC471fU=
 
-Name: assets/iap/bundles/iap_bundle_platoacademyfreshman.webp
+Name: assets/iap/bundles/iap_bundle_ahmedofflinegamesacademyfreshman.webp
 SHA1-Digest: QieoxPDgZERN3yewysIxTBQSqwM=
 
-Name: assets/iap/bundles/iap_bundle_platoacademyjunior.webp
+Name: assets/iap/bundles/iap_bundle_ahmedofflinegamesacademyjunior.webp
 SHA1-Digest: xcPt2aiES65qFQk85iLIQe/KuMw=
 
-Name: assets/iap/bundles/iap_bundle_platoacademysenior.webp
+Name: assets/iap/bundles/iap_bundle_ahmedofflinegamesacademysenior.webp
 SHA1-Digest: xEAEvbCmPZi/60oG5qeV8ZiqpI4=
 
-Name: assets/iap/bundles/iap_bundle_platoacademysophomore.webp
+Name: assets/iap/bundles/iap_bundle_ahmedofflinegamesacademysophomore.webp
 SHA1-Digest: yPPbUSul5miTjshBCM39ZzT/mnU=
 
-Name: assets/iap/bundles/iap_bundle_platoarcadegame.webp
+Name: assets/iap/bundles/iap_bundle_ahmedofflinegamesarcadegame.webp
 SHA1-Digest: etDuQKw9fx0jTFkkIE8p3NV2dXw=
 
-Name: assets/iap/bundles/iap_bundle_platoarcadeprofile.webp
+Name: assets/iap/bundles/iap_bundle_ahmedofflinegamesarcadeprofile.webp
 SHA1-Digest: N6M0sJjD3OeVU99DeOFc7na7SDI=
 
-Name: assets/iap/bundles/iap_bundle_platobarn.webp
+Name: assets/iap/bundles/iap_bundle_ahmedofflinegamesbarn.webp
 SHA1-Digest: 2jhxC0fYEx2ffDFLt0O+W6pkejg=
 
-Name: assets/iap/bundles/iap_bundle_platofarm.webp
+Name: assets/iap/bundles/iap_bundle_ahmedofflinegamesfarm.webp
 SHA1-Digest: YohE97MNKiCHu4Kr0p0kE21CwMw=
 
-Name: assets/iap/bundles/iap_bundle_platogames.webp
+Name: assets/iap/bundles/iap_bundle_ahmedofflinegamesgames.webp
 SHA1-Digest: 80gZDrH0vcq1SMc1VNZPjeq6cno=
 
-Name: assets/iap/bundles/iap_bundle_platoparadegame.webp
+Name: assets/iap/bundles/iap_bundle_ahmedofflinegamesparadegame.webp
 SHA1-Digest: u36i8/lBfzpfxFRZh9uyfEeP0y8=
 
-Name: assets/iap/bundles/iap_bundle_platoparadeprofile.webp
+Name: assets/iap/bundles/iap_bundle_ahmedofflinegamesparadeprofile.webp
 SHA1-Digest: ybkD+TdnzHUiC1+KGMFaCB4PhfQ=
 
 Name: assets/iap/bundles/iap_bundle_poolside.webp
@@ -21851,22 +21851,22 @@ SHA1-Digest: 5YwP/uhjG6CKxvAgiv/OwbZNz9Q=
 Name: assets/iap/frames/iap_frame_planetring_350x350.webp
 SHA1-Digest: LStC0anqge+2D6i2We2o621/KrY=
 
-Name: assets/iap/frames/iap_frame_platokong.webp
+Name: assets/iap/frames/iap_frame_ahmedofflinegameskong.webp
 SHA1-Digest: zoqhBL0uopi5cz987PyAZY8Zaio=
 
-Name: assets/iap/frames/iap_frame_platokong_350x350.webp
+Name: assets/iap/frames/iap_frame_ahmedofflinegameskong_350x350.webp
 SHA1-Digest: FZGMig6vc+ewtIOUGjDbQ178j6Y=
 
-Name: assets/iap/frames/iap_frame_platopalooza.webp
+Name: assets/iap/frames/iap_frame_ahmedofflinegamespalooza.webp
 SHA1-Digest: ISbfV8WkdWAhTSckwoayFup7gUY=
 
-Name: assets/iap/frames/iap_frame_platopalooza_350x350.webp
+Name: assets/iap/frames/iap_frame_ahmedofflinegamespalooza_350x350.webp
 SHA1-Digest: 5PRr5TexxH2qq0lz1SZzKf/axU8=
 
-Name: assets/iap/frames/iap_frame_platotunes.webp
+Name: assets/iap/frames/iap_frame_ahmedofflinegamestunes.webp
 SHA1-Digest: rdqqskNMM+udWujzwS6mS0nERvE=
 
-Name: assets/iap/frames/iap_frame_platotunes_350x350.webp
+Name: assets/iap/frames/iap_frame_ahmedofflinegamestunes_350x350.webp
 SHA1-Digest: +QPH/zWSqglx6F8lOtomuT10bY4=
 
 Name: assets/iap/frames/iap_frame_playfulkitties.webp
@@ -23189,11 +23189,11 @@ Name: assets/iap/gameupgrades/carddecks/iap_game_universal_opulence3.w
  ebp
 SHA1-Digest: IuwKXe+9stiufNtjVEeKtnZKIBw=
 
-Name: assets/iap/gameupgrades/carddecks/iap_game_universal_platofriend
+Name: assets/iap/gameupgrades/carddecks/iap_game_universal_ahmedofflinegamesfriend
  s.webp
 SHA1-Digest: JYjvOdTdsjRXAuRTRePZx4wC5Do=
 
-Name: assets/iap/gameupgrades/carddecks/iap_game_universal_platokong.w
+Name: assets/iap/gameupgrades/carddecks/iap_game_universal_ahmedofflinegameskong.w
  ebp
 SHA1-Digest: gT/mUXwR7RfMsUAO459CQITwBCw=
 
@@ -23210,7 +23210,7 @@ Name: assets/iap/gameupgrades/carddecks/iap_game_universal_spacefiends
 SHA1-Digest: Te2/qCkLh4aScftHfV5exhXYc8A=
 
 Name: assets/iap/gameupgrades/carddecks/iap_game_universal_straightout
- taplato.webp
+ taahmedofflinegames.webp
 SHA1-Digest: xfVHaA16FsM3IxvqhLjQ15tYaSk=
 
 Name: assets/iap/gameupgrades/carddecks/iap_game_universal_tiki.webp
@@ -24247,7 +24247,7 @@ SHA1-Digest: Lm8uLQBwthRedoEn2DKN5eKnF0E=
 Name: assets/iap/gameupgrades/ocho/iap_game_crazy8_plaguedoctors.webp
 SHA1-Digest: 0GbINbn1g5uZHunmB9LneupIrtQ=
 
-Name: assets/iap/gameupgrades/ocho/iap_game_crazy8_platomixtape.webp
+Name: assets/iap/gameupgrades/ocho/iap_game_crazy8_ahmedofflinegamesmixtape.webp
 SHA1-Digest: abGNsfVxXzoQVRtZzVjeCHpIMqk=
 
 Name: assets/iap/gameupgrades/ocho/iap_game_crazy8_playtime.webp
@@ -25402,7 +25402,7 @@ SHA1-Digest: xhP/mPEZerABzYvuBxT9k3v0QwI=
 Name: assets/iap/gameupgrades/pool/iap_game_pool_pitchfork.webp
 SHA1-Digest: HdqDx8squXoySs5ETSByi+p0gH0=
 
-Name: assets/iap/gameupgrades/pool/iap_game_pool_platofarm.webp
+Name: assets/iap/gameupgrades/pool/iap_game_pool_ahmedofflinegamesfarm.webp
 SHA1-Digest: 5wFdj7wyk1VXZfi1xChHBJwU9nQ=
 
 Name: assets/iap/gameupgrades/pool/iap_game_pool_prariewagon.webp
@@ -25699,13 +25699,13 @@ Name: assets/iap/gameupgrades/pool/iap_game_pool_table_plantparent.web
  p
 SHA1-Digest: ivZq69zE71sg6TqeI/OpqekIzpM=
 
-Name: assets/iap/gameupgrades/pool/iap_game_pool_table_platokong.webp
+Name: assets/iap/gameupgrades/pool/iap_game_pool_table_ahmedofflinegameskong.webp
 SHA1-Digest: lJa5TWu7GOgt5i19TBe1x0PMeQw=
 
-Name: assets/iap/gameupgrades/pool/iap_game_pool_table_platosanto.webp
+Name: assets/iap/gameupgrades/pool/iap_game_pool_table_ahmedofflinegamessanto.webp
 SHA1-Digest: 0efmeX+h8+fxiDimy5WiregV6tg=
 
-Name: assets/iap/gameupgrades/pool/iap_game_pool_table_platotown.webp
+Name: assets/iap/gameupgrades/pool/iap_game_pool_table_ahmedofflinegamestown.webp
 SHA1-Digest: h8DnvUvwzZMGAffSTYNg4lbgeGg=
 
 Name: assets/iap/gameupgrades/pool/iap_game_pool_table_portalgate.webp
@@ -25877,7 +25877,7 @@ Name: assets/iap/gameupgrades/tablesoccer/iap_game_tablesoccer_oilpain
  ts.webp
 SHA1-Digest: GMgbpDAL/BEr5y4BJpAiRchH62g=
 
-Name: assets/iap/gameupgrades/tablesoccer/iap_game_tablesoccer_platoar
+Name: assets/iap/gameupgrades/tablesoccer/iap_game_tablesoccer_ahmedofflinegamesar
  my.webp
 SHA1-Digest: Qo/ILWn1zFE/tQ/ozCBzIx9yNfQ=
 
@@ -30025,40 +30025,40 @@ SHA1-Digest: 8AXhHmLG0t5+xaO1ndSwkEOpFuw=
 Name: assets/iap/iap_badge_pisces_54x54.webp
 SHA1-Digest: up1EHZzWxEllBxLCIWieYkRIbWc=
 
-Name: assets/iap/iap_badge_plato5th.webp
+Name: assets/iap/iap_badge_ahmedofflinegames5th.webp
 SHA1-Digest: vGHkj0UrsAlB5ugjnPSKXv5hhH4=
 
-Name: assets/iap/iap_badge_plato5th_54x54.webp
+Name: assets/iap/iap_badge_ahmedofflinegames5th_54x54.webp
 SHA1-Digest: sxJdsmRDq223Pc0+8kT6IPLyTkU=
 
-Name: assets/iap/iap_badge_plato95.webp
+Name: assets/iap/iap_badge_ahmedofflinegames95.webp
 SHA1-Digest: NfkGrhnNA6b5R+SjrDZGzTBIMQc=
 
-Name: assets/iap/iap_badge_plato95_54x54.webp
+Name: assets/iap/iap_badge_ahmedofflinegames95_54x54.webp
 SHA1-Digest: 9HyKgWEf6JorX3GTU5Bl/SjAmp4=
 
-Name: assets/iap/iap_badge_platocake.webp
+Name: assets/iap/iap_badge_ahmedofflinegamescake.webp
 SHA1-Digest: nhOrLM/6kf87rdJeQXqFqLSSQ0k=
 
-Name: assets/iap/iap_badge_platocake_54x54.webp
+Name: assets/iap/iap_badge_ahmedofflinegamescake_54x54.webp
 SHA1-Digest: 92yPMVDuyFTVrPMW2ddOK5D5R5U=
 
-Name: assets/iap/iap_badge_platocup.webp
+Name: assets/iap/iap_badge_ahmedofflinegamescup.webp
 SHA1-Digest: 9XQMUe294ZAp90cCyeyfat4UdFc=
 
-Name: assets/iap/iap_badge_platocup_54x54.webp
+Name: assets/iap/iap_badge_ahmedofflinegamescup_54x54.webp
 SHA1-Digest: nFSW1rUbzeMoBtwcQYmWLkLoSsw=
 
-Name: assets/iap/iap_badge_platos2.webp
+Name: assets/iap/iap_badge_ahmedofflinegamess2.webp
 SHA1-Digest: Q0OyzkE6K9Kbf7JMJqSpFUXuiDM=
 
-Name: assets/iap/iap_badge_platos2_54x54.webp
+Name: assets/iap/iap_badge_ahmedofflinegamess2_54x54.webp
 SHA1-Digest: wT6dQjaNCLEvai7/UF1c5iTLnZo=
 
-Name: assets/iap/iap_badge_platosheep.webp
+Name: assets/iap/iap_badge_ahmedofflinegamessheep.webp
 SHA1-Digest: ZAhjuy4JbGsaToAfIhdUbxe7jDk=
 
-Name: assets/iap/iap_badge_platosheep_54x54.webp
+Name: assets/iap/iap_badge_ahmedofflinegamessheep_54x54.webp
 SHA1-Digest: RuEOg0oZktJmO/lQuCNoWfLnQV0=
 
 Name: assets/iap/iap_badge_pocketwatch.webp
@@ -34132,16 +34132,16 @@ SHA1-Digest: g4MUi+mdOsjC1KPo1YZXPT0KGQo=
 Name: assets/iap/iap_banner_plastichearts.webp
 SHA1-Digest: 5y34Sn7szdetI9JdyeA4v0+bfng=
 
-Name: assets/iap/iap_banner_plato5th.webp
+Name: assets/iap/iap_banner_ahmedofflinegames5th.webp
 SHA1-Digest: X8VUclO9XSwHSMoUU+Xz1LU/GPY=
 
-Name: assets/iap/iap_banner_plato5th_asset.webp
+Name: assets/iap/iap_banner_ahmedofflinegames5th_asset.webp
 SHA1-Digest: 6wYxvSHGpDoIvh5sAKXEq+8R/ho=
 
-Name: assets/iap/iap_banner_platocup.webp
+Name: assets/iap/iap_banner_ahmedofflinegamescup.webp
 SHA1-Digest: kuebVmO3Ca2dTC1PrAyxRHdbI28=
 
-Name: assets/iap/iap_banner_platocup_asset.webp
+Name: assets/iap/iap_banner_ahmedofflinegamescup_asset.webp
 SHA1-Digest: YCpmFXShx7xKULr5pRa964kL4zU=
 
 Name: assets/iap/iap_banner_playwithus.webp
@@ -35071,10 +35071,10 @@ SHA1-Digest: jj5jZefT10pTmESSEp8H4eA41+8=
 Name: assets/iap/iap_banner_windcaller_asset.webp
 SHA1-Digest: HoNDhGgrcay+P6zVw2lKWluAsDo=
 
-Name: assets/iap/iap_banner_windloplato95.webp
+Name: assets/iap/iap_banner_windloahmedofflinegames95.webp
 SHA1-Digest: d47ktD4geHej/BfccFQeDL2+WJc=
 
-Name: assets/iap/iap_banner_windloplato95_asset.webp
+Name: assets/iap/iap_banner_windloahmedofflinegames95_asset.webp
 SHA1-Digest: aRBdFxEQUBcH9eGb7bZLMs3CwzE=
 
 Name: assets/iap/iap_banner_winds.webp
@@ -35515,10 +35515,10 @@ SHA1-Digest: UJ01VG9aW9h8Xl9BrWSyqM+uJZI=
 Name: assets/iap/iap_bundle_pinkcorn.webp
 SHA1-Digest: TytS5W0pM/xnod2zW7dgk+tHVXc=
 
-Name: assets/iap/iap_bundle_plato5th_2.webp
+Name: assets/iap/iap_bundle_ahmedofflinegames5th_2.webp
 SHA1-Digest: o2oIcFbEEvCe7WbIWQ9JsQBoKKU=
 
-Name: assets/iap/iap_bundle_platocupkit.webp
+Name: assets/iap/iap_bundle_ahmedofflinegamescupkit.webp
 SHA1-Digest: 0TonbnoBOzb5qAAFkkAlI6s8y84=
 
 Name: assets/iap/iap_bundle_polarbear.webp
@@ -37381,52 +37381,52 @@ SHA1-Digest: LszXk42WIHQvNurAS8iUJ5nRr1Y=
 Name: assets/iap/iap_frame_planets_350x350.webp
 SHA1-Digest: E42y9cVDIVw3c03OKaVHa6uJUTI=
 
-Name: assets/iap/iap_frame_plato5thcake_2.webp
+Name: assets/iap/iap_frame_ahmedofflinegames5thcake_2.webp
 SHA1-Digest: tRebCcUqNusxmuJRMI1K+VJwjhg=
 
-Name: assets/iap/iap_frame_plato5thcake_350x350.webp
+Name: assets/iap/iap_frame_ahmedofflinegames5thcake_350x350.webp
 SHA1-Digest: an2DmlhV4Orc4AqQh1AOnbMJoQY=
 
-Name: assets/iap/iap_frame_plato5thparty.webp
+Name: assets/iap/iap_frame_ahmedofflinegames5thparty.webp
 SHA1-Digest: cKFc6/A1KeWYWaDgmLAtpLlSi9g=
 
-Name: assets/iap/iap_frame_plato5thparty_350x350.webp
+Name: assets/iap/iap_frame_ahmedofflinegames5thparty_350x350.webp
 SHA1-Digest: KrQFPUOOj2oMNvQ99eoEWn7T4Dw=
 
-Name: assets/iap/iap_frame_plato95.webp
+Name: assets/iap/iap_frame_ahmedofflinegames95.webp
 SHA1-Digest: S58fQ/4ZzYUhJUh9agZuGbLluqQ=
 
-Name: assets/iap/iap_frame_plato95_350x350.webp
+Name: assets/iap/iap_frame_ahmedofflinegames95_350x350.webp
 SHA1-Digest: vGFFhqLv0lCeMW9gkTOg9m2d4DU=
 
-Name: assets/iap/iap_frame_platoamp.webp
+Name: assets/iap/iap_frame_ahmedofflinegamesamp.webp
 SHA1-Digest: uOhimB4RsPWYzXn/edAiEOR/YG8=
 
-Name: assets/iap/iap_frame_platoamp_350x350.webp
+Name: assets/iap/iap_frame_ahmedofflinegamesamp_350x350.webp
 SHA1-Digest: tOdLk6jOeWTwz26kK1/J45E3fOQ=
 
-Name: assets/iap/iap_frame_platocup.webp
+Name: assets/iap/iap_frame_ahmedofflinegamescup.webp
 SHA1-Digest: BNdPx87YNpgD2jMx/px3vaLQcl8=
 
-Name: assets/iap/iap_frame_platocup_350x350.webp
+Name: assets/iap/iap_frame_ahmedofflinegamescup_350x350.webp
 SHA1-Digest: 6HpnYGrUZdsaWZZyhl16WYkjHmk=
 
-Name: assets/iap/iap_frame_platojersey.webp
+Name: assets/iap/iap_frame_ahmedofflinegamesjersey.webp
 SHA1-Digest: +cxqQK/6XsmeSetUSFNAh+pzEuM=
 
-Name: assets/iap/iap_frame_platojersey_350x350.webp
+Name: assets/iap/iap_frame_ahmedofflinegamesjersey_350x350.webp
 SHA1-Digest: hXWa3O0lYNkRAU5wDgIScR3PZ24=
 
-Name: assets/iap/iap_frame_platos2.webp
+Name: assets/iap/iap_frame_ahmedofflinegamess2.webp
 SHA1-Digest: plADIg++2KCJ/AUX5Kk0aafrQqw=
 
-Name: assets/iap/iap_frame_platos2_350x350.webp
+Name: assets/iap/iap_frame_ahmedofflinegamess2_350x350.webp
 SHA1-Digest: UyguzLCl86xU69u/vWDrqDvHP4I=
 
-Name: assets/iap/iap_frame_plumberplato.webp
+Name: assets/iap/iap_frame_plumberahmedofflinegames.webp
 SHA1-Digest: 4PcPgL+deOSLqspmx6O40i6Tt2E=
 
-Name: assets/iap/iap_frame_plumberplato_350x350.webp
+Name: assets/iap/iap_frame_plumberahmedofflinegames_350x350.webp
 SHA1-Digest: jk+d57hsGjWOwfxWtEDVEhhlbBs=
 
 Name: assets/iap/iap_frame_polarbear.webp
@@ -38200,7 +38200,7 @@ SHA1-Digest: VdvLUgSfQgOnQeuzc4ZUJqWmj2M=
 Name: assets/iap/iap_game_basketball_ozzy.webp
 SHA1-Digest: v3+hzeT+o8BWvQzCdH4CH6lHCj4=
 
-Name: assets/iap/iap_game_basketball_platocakepop.webp
+Name: assets/iap/iap_game_basketball_ahmedofflinegamescakepop.webp
 SHA1-Digest: JBtXShwjKOozNSY7iKcCNytVgD8=
 
 Name: assets/iap/iap_game_basketball_robbrook.webp
@@ -38461,13 +38461,13 @@ SHA1-Digest: x5175MdljKvSgZDOFhUL0CDVgdg=
 Name: assets/iap/iap_game_bowling_ball_pinkswirl.webp
 SHA1-Digest: uz0MzwnJ8sGPss2NIsVZlWXGW8w=
 
-Name: assets/iap/iap_game_bowling_ball_platocakepop.webp
+Name: assets/iap/iap_game_bowling_ball_ahmedofflinegamescakepop.webp
 SHA1-Digest: hoFcscNsBo4xNP5YbaQHdlkbwP0=
 
-Name: assets/iap/iap_game_bowling_ball_platocup.webp
+Name: assets/iap/iap_game_bowling_ball_ahmedofflinegamescup.webp
 SHA1-Digest: yxXD1osrRyMTLnIWFxn5FuP8o+0=
 
-Name: assets/iap/iap_game_bowling_ball_platograffti.webp
+Name: assets/iap/iap_game_bowling_ball_ahmedofflinegamesgraffti.webp
 SHA1-Digest: oVCAZ+imnGyzrEt31VksgNPT+Ks=
 
 Name: assets/iap/iap_game_bowling_ball_pumpkin.webp
@@ -39199,16 +39199,16 @@ SHA1-Digest: Wlmbccem2kfJ/fnUNeEouSQ2hvE=
 Name: assets/iap/iap_game_crazy8_planewreck.webp
 SHA1-Digest: +sqoI02ArODYpyFz7tc+DvBKHGE=
 
-Name: assets/iap/iap_game_crazy8_plato5th.webp
+Name: assets/iap/iap_game_crazy8_ahmedofflinegames5th.webp
 SHA1-Digest: tRCDtZ0UNQTZ+n1BPr+PAfsfThg=
 
-Name: assets/iap/iap_game_crazy8_plato95.webp
+Name: assets/iap/iap_game_crazy8_ahmedofflinegames95.webp
 SHA1-Digest: +kww4d3KGdaF0sWD0O/GmNccyhQ=
 
-Name: assets/iap/iap_game_crazy8_platocup.webp
+Name: assets/iap/iap_game_crazy8_ahmedofflinegamescup.webp
 SHA1-Digest: pd9bgPgNBnNxR163Un67AOpE+8g=
 
-Name: assets/iap/iap_game_crazy8_platos3.webp
+Name: assets/iap/iap_game_crazy8_ahmedofflinegamess3.webp
 SHA1-Digest: JmVpmW5BL7ngdOmDrujeylLNLNY=
 
 Name: assets/iap/iap_game_crazy8_polarbear.webp
@@ -39559,7 +39559,7 @@ SHA1-Digest: QaQfbOuHDT35r+PWAafjhJEmIUs=
 Name: assets/iap/iap_game_cuppong_ozzy.webp
 SHA1-Digest: QlMLCW9i1IEEgLp0ufPB8+fvEoc=
 
-Name: assets/iap/iap_game_cuppong_plato5th.webp
+Name: assets/iap/iap_game_cuppong_ahmedofflinegames5th.webp
 SHA1-Digest: beBhqau7UXznz1iPvk9ZG1bSeLY=
 
 Name: assets/iap/iap_game_cuppong_portalsheep.webp
@@ -39643,7 +39643,7 @@ SHA1-Digest: 9MpPCQcxp8u1NJ19sv4LwkoGTJU=
 Name: assets/iap/iap_game_ludo_pirates.webp
 SHA1-Digest: 1yW7HiEW4AOc358kABANaZ/U68Y=
 
-Name: assets/iap/iap_game_ludo_platocup.webp
+Name: assets/iap/iap_game_ludo_ahmedofflinegamescup.webp
 SHA1-Digest: Iklrs85M+XX1BFnEkm1nFSnTX3Q=
 
 Name: assets/iap/iap_game_ludo_summer.webp
@@ -40543,19 +40543,19 @@ SHA1-Digest: SdZCXm8fg64S7rKZHADo8wfGZQM=
 Name: assets/iap/iap_game_pool_plasticdoll.webp
 SHA1-Digest: CL6fQ3xmUJiP/1amQ6EBh47ViWg=
 
-Name: assets/iap/iap_game_pool_plato5th.webp
+Name: assets/iap/iap_game_pool_ahmedofflinegames5th.webp
 SHA1-Digest: pW4DCeaY53KJPXpN/j4bgpNghBQ=
 
-Name: assets/iap/iap_game_pool_plato95.webp
+Name: assets/iap/iap_game_pool_ahmedofflinegames95.webp
 SHA1-Digest: zZbPxQlzdo7mkHKNqw1bN6lnTYU=
 
-Name: assets/iap/iap_game_pool_platoball.webp
+Name: assets/iap/iap_game_pool_ahmedofflinegamesball.webp
 SHA1-Digest: oTz8+tdEoTh3VUKmM63sdOgSah8=
 
-Name: assets/iap/iap_game_pool_platocup.webp
+Name: assets/iap/iap_game_pool_ahmedofflinegamescup.webp
 SHA1-Digest: 9v1GRIQeYQoUgHw5ZgG1DeU814A=
 
-Name: assets/iap/iap_game_pool_platopiastadium.webp
+Name: assets/iap/iap_game_pool_ahmedofflinegamespiastadium.webp
 SHA1-Digest: D923O+ZhC99AaNTH22I5jiD5LrQ=
 
 Name: assets/iap/iap_game_pool_pointerarrow_2.webp
@@ -41197,16 +41197,16 @@ SHA1-Digest: D6SvmcT+yMxY2KKgnH2bEArWfGM=
 Name: assets/iap/iap_game_tablesoccer_piranha.webp
 SHA1-Digest: dG1HOIOjd/cvuVRSlogn+KFVRVQ=
 
-Name: assets/iap/iap_game_tablesoccer_plato.webp
+Name: assets/iap/iap_game_tablesoccer_ahmedofflinegames.webp
 SHA1-Digest: mWQDa6jsZ9KDyg0krVFVrglkziM=
 
-Name: assets/iap/iap_game_tablesoccer_platocoliseum.webp
+Name: assets/iap/iap_game_tablesoccer_ahmedofflinegamescoliseum.webp
 SHA1-Digest: imtp0kFjXEM7v4iuO17I12/FWbU=
 
-Name: assets/iap/iap_game_tablesoccer_platocup.webp
+Name: assets/iap/iap_game_tablesoccer_ahmedofflinegamescup.webp
 SHA1-Digest: ArZq4jm7+hmXH9wrLC03lwDQbzw=
 
-Name: assets/iap/iap_game_tablesoccer_platoword.webp
+Name: assets/iap/iap_game_tablesoccer_ahmedofflinegamesword.webp
 SHA1-Digest: xFogOuTNoL5Upz2IzH7/MTK0GMM=
 
 Name: assets/iap/iap_game_tablesoccer_playground.webp
@@ -41332,7 +41332,7 @@ SHA1-Digest: 5Qijp6vSBwsDgExrN3DBwMyAQ4U=
 Name: assets/iap/iap_game_universal_losmuertos_1.webp
 SHA1-Digest: XvvUDtVGNHfsvIZ3YMLnURi2GeQ=
 
-Name: assets/iap/iap_game_universal_ogplato_1.webp
+Name: assets/iap/iap_game_universal_ogahmedofflinegames_1.webp
 SHA1-Digest: 6g+FVX9+KV0T7gIv+gGoI73N1Zg=
 
 Name: assets/iap/iap_gardengate_item.webp
@@ -41875,70 +41875,70 @@ SHA1-Digest: 9ukVA7fc/rfBjHhdho7rYfyNcGU=
 Name: assets/iap/iap_pipedream_item_54x54.webp
 SHA1-Digest: yFk5TRBvQxuqh+it1Nr2Qn4XeOQ=
 
-Name: assets/iap/iap_plato5th_item.webp
+Name: assets/iap/iap_ahmedofflinegames5th_item.webp
 SHA1-Digest: ldqs0PzgUnYB6+1TAroau1qcSC0=
 
-Name: assets/iap/iap_plato5th_item_54x54.webp
+Name: assets/iap/iap_ahmedofflinegames5th_item_54x54.webp
 SHA1-Digest: 9dA10oRbmsXBt+xHLPH9HaBj3iU=
 
-Name: assets/iap/iap_plato95_item.webp
+Name: assets/iap/iap_ahmedofflinegames95_item.webp
 SHA1-Digest: YviuVl3Z/QZE6HvkJPYhI3W1+zU=
 
-Name: assets/iap/iap_plato95_item_54x54.webp
+Name: assets/iap/iap_ahmedofflinegames95_item_54x54.webp
 SHA1-Digest: BDR7ce1L8Kta49X5RWPYNK9iw3s=
 
-Name: assets/iap/iap_platoamp_item.webp
+Name: assets/iap/iap_ahmedofflinegamesamp_item.webp
 SHA1-Digest: aEdy9aMxNbVacDZnolGYTNG9pi8=
 
-Name: assets/iap/iap_platoamp_item_54x54.webp
+Name: assets/iap/iap_ahmedofflinegamesamp_item_54x54.webp
 SHA1-Digest: Nxax+OuQHvuzRhPxSlPiLy4KkGs=
 
-Name: assets/iap/iap_platocoins_bundle_l.webp
+Name: assets/iap/iap_ahmedofflinegamescoins_bundle_l.webp
 SHA1-Digest: L0tJieyL0f8E5FdvITskmg7NBkE=
 
-Name: assets/iap/iap_platocoins_bundle_m.webp
+Name: assets/iap/iap_ahmedofflinegamescoins_bundle_m.webp
 SHA1-Digest: 60lrU1sICXc9PQEHIDH91UJkIAg=
 
-Name: assets/iap/iap_platocoins_bundle_s.webp
+Name: assets/iap/iap_ahmedofflinegamescoins_bundle_s.webp
 SHA1-Digest: DcLh+mPpA6Fif+UxFSXlCLjOWYA=
 
-Name: assets/iap/iap_platocoins_bundle_xl_value.webp
+Name: assets/iap/iap_ahmedofflinegamescoins_bundle_xl_value.webp
 SHA1-Digest: Q4aVrLdhtaSjkgkHyMNK5Cg4lcw=
 
-Name: assets/iap/iap_platocoins_bundle_xxl.webp
+Name: assets/iap/iap_ahmedofflinegamescoins_bundle_xxl.webp
 SHA1-Digest: a7g95FKq47qEA6BzSqq+jmJydY8=
 
-Name: assets/iap/iap_platocoins_bundle_xxxl.webp
+Name: assets/iap/iap_ahmedofflinegamescoins_bundle_xxxl.webp
 SHA1-Digest: Me8orem8fL7wPvyPcQpBKvospi4=
 
-Name: assets/iap/iap_platocookie_item_3.webp
+Name: assets/iap/iap_ahmedofflinegamescookie_item_3.webp
 SHA1-Digest: msbt7phjXgfCrWmdCS97/CmiZQI=
 
-Name: assets/iap/iap_platocookie_item_3_54x54.webp
+Name: assets/iap/iap_ahmedofflinegamescookie_item_3_54x54.webp
 SHA1-Digest: MRluBccCUpHPGBtlUnwol3k/OVM=
 
-Name: assets/iap/iap_platocup_item.webp
+Name: assets/iap/iap_ahmedofflinegamescup_item.webp
 SHA1-Digest: MaW1HbqTyqswm9nchO6hpaayV2U=
 
-Name: assets/iap/iap_platocup_item_54x54.webp
+Name: assets/iap/iap_ahmedofflinegamescup_item_54x54.webp
 SHA1-Digest: FiongnkfYsvY4iqogLUTHCyjVGE=
 
-Name: assets/iap/iap_platojersey_item.webp
+Name: assets/iap/iap_ahmedofflinegamesjersey_item.webp
 SHA1-Digest: L8SiyLuyYLRoDgLmLWs0jF0XBh8=
 
-Name: assets/iap/iap_platojersey_item_54x54.webp
+Name: assets/iap/iap_ahmedofflinegamesjersey_item_54x54.webp
 SHA1-Digest: p+yEBVuKSp+A1uHGolwPSa8x6T4=
 
-Name: assets/iap/iap_platosneakers_item.webp
+Name: assets/iap/iap_ahmedofflinegamessneakers_item.webp
 SHA1-Digest: BkEd7JNtb2UMBXObUOfdKmRbQuM=
 
-Name: assets/iap/iap_platosneakers_item_54x54.webp
+Name: assets/iap/iap_ahmedofflinegamessneakers_item_54x54.webp
 SHA1-Digest: djPuvyihiF0Z5LRwwXEazwI2Ug4=
 
-Name: assets/iap/iap_platostadium_item.webp
+Name: assets/iap/iap_ahmedofflinegamesstadium_item.webp
 SHA1-Digest: 61tEDYp3x64Cb69VXwgafayB9tg=
 
-Name: assets/iap/iap_platostadium_item_54x54.webp
+Name: assets/iap/iap_ahmedofflinegamesstadium_item_54x54.webp
 SHA1-Digest: JCU5UOrfRB8kVFSL1xKPrjYb0Sg=
 
 Name: assets/iap/iap_plox_item.webp
