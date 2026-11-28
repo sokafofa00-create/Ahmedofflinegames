@@ -1,0 +1,18 @@
+name: Sync to Ahmedofflinegames
+
+on:
+  workflow_dispatch:
+
+jobs:
+  sync-repo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Source Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Push to Ahmedofflinegames
+        run: |
+          git remote add target https://x-access-token:${{ secrets.TARGET_REPO_PAT }}@github.com/sokafofa00-create/Ahmedofflinegames.git
+          git push -f target main:main
