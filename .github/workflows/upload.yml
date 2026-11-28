@@ -1,0 +1,17 @@
+name: upload-plato
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download XAPK from Uptodown
+        run: curl -fL --retry 3 -o plato-7.9.1.xapk "https://dw.uptodown.net/dwn/OESXYaGsFBFMzg-LSg7DBsODR7hRGBXj0OkXQRAqsYkRspUskoXxhPaIBzHhR7XMXt4ee7CGcKtB5DNk7a5u72ng4qe1j0nW5cGTrqCF_8BK8HdMXzxJbrqzMJTOM3Et/AP7T8HCR0PdU9uIn2CLjx0_pRRYAUct7qTVT2q_3hRCoIZxFx4RbkDzOCKYEjaipEk3D_5bdjTxHuEC4MwC0YpMjaJSkF9p2s26kQRB0zjG5MRef1DxtAp4rM86dKixP/lN9eA-456uMCpTNNpmVXb7RBN1oRg67VTv7Ia7I4i4lriiVBlb3N8a3H3OmhmLK7MTvKaYXxcLQ0AbLDjMP77WBbYLyzS-R9elI0W5XpqMi-1mdwhV-6PZKN-4S7N2x1/plato-7-9-1.xapk"
+      - name: Check size and hash
+        run: ls -l plato-7.9.1.xapk && sha256sum plato-7.9.1.xapk
+      - name: Create release with asset
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh release create v7.9.1 plato-7.9.1.xapk --title "Plato 7.9.1 (XAPK)" --notes "Plato 7.9.1 XAPK from Uptodown (https://plato.en.uptodown.com/android). SHA-256: 5bd80fe1a3186daa47deec2008d7363e53e092e6aafc9308c6498270d5d7b49f"
