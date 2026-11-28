@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <int name="NewUserReminderIsNew" value="2" />
+    <boolean name="NewUserReminderPrefKey" value="true" />
+    <boolean name="SocialNetworkReminderAlreadyShown" value="true" />
+</map>

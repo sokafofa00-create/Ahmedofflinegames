@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="webStoreUri">https://platoapp.com/in-app/shop</string>
+    <string name="game">https://games-prod.platocdn.com</string>
+    <string name="webDefaultBrowserUri">https://open.platoapp.com</string>
+    <string name="webAuthUri">https://platoapp.com/in-app/auth</string>
+    <string name="report">https://clientmonitor-prod.platocorp.com/report</string>
+    <string name="dynamicAssets">https://game-assets-prod.platocdn.com</string>
+    <string name="profUpload">https://mediaproxy-prod.platocorp.com/profile_picture/</string>
+    <string name="profDownloadNew">https://profile-prod.platocdn.com</string>
+    <string name="staticAssets">https://profile.platocdn.com</string>
+</map>

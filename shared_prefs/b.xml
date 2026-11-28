@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <long name="lastDbCleanupTime" value="1795728348693" />
+    <boolean name="friendsList" value="false" />
+    <long name="backupAccountRepeatPrefKey2.0" value="1795728591514" />
+    <string name="PREFERRED_LANGUAGE_REGION_KEY">US</string>
+    <boolean name="groupsList" value="false" />
+    <boolean name="homeEvents" value="true" />
+    <int name="PlatoInternalVersionKey" value="54" />
+</map>

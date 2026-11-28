@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <set name="CachedParams" />
+    <int name="lastVersionCodeUsed" value="810305001" />
+    <set name="CachedFlagsEnabled">
+        <string>WebViewMultiProfileSkipDefaultProfile</string>
+        <string>EnablePerfettoSystemTracing</string>
+        <string>WebViewBackgroundTracingInit</string>
+    </set>
+    <set name="CachedFlagsDisabled" />
+</map>

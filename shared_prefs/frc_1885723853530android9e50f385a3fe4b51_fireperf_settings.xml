@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="last_fetch_etag">etag-885723853530-fireperf-fetch--922884329</string>
+    <long name="backoff_end_time_in_millis" value="-1" />
+    <long name="last_template_version" value="2671" />
+    <int name="last_fetch_status" value="-1" />
+    <long name="last_fetch_time_in_millis" value="1795727896967" />
+    <int name="num_failed_fetches" value="0" />
+</map>

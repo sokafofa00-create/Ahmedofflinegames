@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <long name="com.google.firebase.perf.NetworkRequestSamplingRate" value="4584579085060984079" />
+    <boolean name="com.google.firebase.perf.ExperimentTTID" value="true" />
+    <long name="com.google.firebase.perf.FragmentSamplingRate" value="4591870180066957722" />
+    <boolean name="com.google.firebase.perf.SdkEnabled" value="true" />
+    <long name="com.google.firebase.perf.TraceSamplingRate" value="4601620884445384537" />
+    <string name="com.google.firebase.perf.SdkDisabledVersions"></string>
+    <long name="com.google.firebase.perf.SessionSamplingRate" value="4554965022925689122" />
+</map>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <long name="first_open_time" value="1795727887627" />
+    <string name="gmp_app_id">1:885723853530:android:9e50f385a3fe4b51</string>
+    <string name="previous_os_version">10</string>
+    <string name="app_instance_id">a0c1a0a3e554beb25fd72640e8fa8ae0</string>
+    <boolean name="has_been_opened" value="true" />
+    <long name="session_id" value="1795727888" />
+    <long name="health_monitor:start" value="1795727887954" />
+    <boolean name="allow_remote_dynamite" value="true" />
+    <boolean name="use_service" value="true" />
+    <long name="last_pause_time" value="1795728955009" />
+    <boolean name="start_new_session" value="false" />
+    <boolean name="deferred_analytics_collection" value="false" />
+</map>

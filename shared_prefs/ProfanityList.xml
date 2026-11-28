@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <int name="PREF_AVATAR_SIDE_LENGTH_IN_PIXELS" value="300" />
+    <int name="SkuChatPass" value="66000" />
+    <boolean name="AndroidReportDuplicateMessages" value="false" />
+    <int name="profanityListStringCountKey" value="1" />
+    <set name="DDMonitorForceEnabledIds">
+        <string>d2166d39a317b25cace3bd9b8b5f60c3</string>
+        <string>0b613eda95685ffe2e0b2fe5750b21e8</string>
+        <string>70839be686cea78311995728c1130e3e</string>
+        <string>b69715b462b63472f672d3fa79d295d1</string>
+        <string>2a0e2901eb55b93058cb7069f153db59</string>
+        <string>a8777ae39832f318d361ac9e72f73fef</string>
+        <string>bbfa14c1324d36dc659d166e74ce8a38</string>
+        <string>6f3743fec63e1a5d3f71174f7bbe50e7</string>
+        <string>603d5d1e9f6967c9532da1ce5b2878bc</string>
+        <string>d3d58363d5e4d994f9a8609581f44ea0</string>
+        <string>98fc6cf2738f487ae216ffc5735583ca</string>
+        <string>d9a8186e5d041d2c326eec9a867b1fcf</string>
+        <string>fd49648471a33637e597a3b5473b9780</string>
+        <string>2a51af627c0121ce2ea7cb569d83dd2c</string>
+        <string>b4207d604e5259cdb43f4cf09aa7f641</string>
+        <string>a4f17217919b843ebef9ba358e2ab7cd</string>
+        <string>93e55b51150ac6187f62418771793a1c</string>
+        <string>c2d6a11d18cc9f1d00041ed1fdafddeb</string>
+        <string>21643537563588aa5fce52fca930fa03</string>
+        <string>91c4c9358b860bbe508cdc784d29ecde</string>
+        <string>450ad910f2d2ba1936b3eb92985d44e8</string>
+        <string>a2a921dce3264ddee2ecbc5d3f36a716</string>
+        <string>b43770aafbb39b563dab5afba98c018e</string>
+        <string>9e3a4a55e163f635fd50fdfd90e6b9bc</string>
+        <string>2ad5da1defc25fab9e1f02da7fd07175</string>
+        <string>03c0e88f40d3a1085cc98964fedd12d3</string>
+        <string>4e269d276b2e0baeba0b6f94b562f8a8</string>
+        <string>a85d872b74cf977f9da68dc7cae09462</string>
+        <string>52aeadb9aeac58634db1c57617929a83</string>
+        <string>614c4ceb7bebbfb97378eb1c11478b8b</string>
+        <string>b43ca6a089ad10e603305b981242224f</string>
+        <string>7534c4ba619116013c1abadb1fcab03b</string>
+        <string>d2985eb11edb36abc267b0c18c7bc196</string>
+        <string>4aa8c19201fcbcbec24e44b9b9b6c5d3</string>
+        <string>0e9db8beb8b4354e46db2cdc3719e697</string>
+        <string>34c0c5c8e7be54c8d2266ddb2f7338a5</string>
+        <string>91092704bb9d64f827fd1e34a73619b3</string>
+        <string>27e9ca09aaecb806698577b29f5c6e88</string>
+        <string>ee07ec5096f4af98aff7d860d08c90ae</string>
+        <string>c0e3317ff910e44bd75ae5f65d598e54</string>
+        <string>b50745d1b4aef336bdc671c166bd041e</string>
+        <string>260fefb2c129cc83394109335f758b80</string>
+        <string>e9f65bcdb34d7f0dd93126769d970f34</string>
+    </set>
+    <int name="SkuAccountRegistered" value="510" />
+    <string name="PREF_USERS_IDS_FOR_EXTENDED_DATABASE_LOGS">4mvlcxh02q24-wlihum3b2tim</string>
+    <boolean name="PREF_EventDrivenReconnectEnabled" value="false" />
+    <float name="sst" value="0.5" />
+    <string name="RemoteConfigAppLinkFriendsKey">friends</string>
+    <boolean name="PREF_IgnoreInjectedGameTouches" value="true" />
+    <string name="RemoteConfigAppLinkGamesKey">games</string>
+    <float name="DDRumSampleRate" value="0.1" />
+    <string name="EventsURL">https://platoapp.com/in-app</string>
+    <float name="DDMonitorSampleRate" value="0.002" />
+    <long name="PREF_ReconnectAwaitAfterAttempts" value="4" />
+    <string name="SORTED_PROFILE_COLLECTION_CATEGORIES">banners,chat_upgrades,hat_frames,stars,badges_stickers,game_upgrades</string>
+    <string name="RemoteConfigAppLinkProfileKey">profile</string>
+    <boolean name="PREF_GrpcEagerReconnectEnabled" value="false" />
+    <boolean name="PREF_PoopStatsUpdateOffload" value="true" />
+    <boolean name="PREF_WebViewConsoleLoggingEnabled" value="false" />
+    <int name="wpq" value="50" />
+    <int name="SkuChangePlatoId" value="250" />
+    <string name="RemoteConfigAppLinkChatKey">chat</string>
+    <string name="profanityListStringPrefixKey0">(?i)\b(a_s_s|anai|anal|anjing|anus|ar5e|arrse|arse|ass|ass-fucker|asses|assfucker|assfukka|asshole|assholes|asswhole|b!tch|b00bs|b17ch|b1tch|ballbag|ballsack|bangang|bangsat|bastard|bastardo|beastial|beastiality|bellend|bestial|bestiality|biatch|bich|bitch|bitcher|bitchers|bitches|bitchin|bitching|blowjob|blowjobs|boiolas|bollera|boner|boob|boobs|booobs|boooobs|booooobs|booooooobs|booty|breasts|buceta|butt|butt|butthoie|butthole|buttmuch|buttplug|c0ck|c0cksucker|cabron|cabrón|cawk|chiga|chigga|chink|chupapollas|cipa|cl1t|clit|clitoris|clits|cnut|cock|cock-sucker|cockface|cockhead|cockmunch|cockmuncher|cocks|cocksuck|cocksucked|cocksucker|cocksucking|cocksucks|cocksuka|cocksukka|cok|cokmuncher|coksucka|concha|condom|coon|coprofagía|coño|cuckiord|cucklord|cuckoid|cuckold|cucks|culo|cum|cummer|cumming|cums|cumshot|cunilingus|cunillingus|cunnilingus|cunt|cuntlick|cuntlicker|cuntlicking|cunts|cyberfuc|cyberfuck|cyberfucked|cyberfucker|cyberfuckers|cyberfucking|d1ck|dick|dickhead|dildo|dildos|dirsa|dlck|dog-fucker|doggin|dogging|donkeyribber|dq|dyke|ejaculate|ejaculated|ejaculates|ejaculating|ejaculatings|ejaculation|ejakulate|endia|endian|endians|endianz|esperma|f4nny|f_u_c_k|fag|fagging|faggitt|faggot|faggs|fagot|fagots|fags|fakkot|fanny|fannyflaps|fannyfucker|fanyy|fatass|fcuk|fcuker|fcuking|feck|fecker|felching|fellate|fellatio|fingerfuck|fingerfucked|fingerfucker|fingerfuckers|fingerfucking|fingerfucks|fistfuck|fistfucked|fistfucker|fistfuckers|fistfucking|fistfuckings|fistfucks|flange|follador|follar|fook|fooker|fuck|fucka|fucked|fucker|fuckers|fuckhead|fuckheads|fuckin|fucking|fuckings|fuckingshitmotherfucker|fuckme|fucks|fuckwhit|fuckwit|fudgepacker|fuk|fuker|fukker|fukkin|fuks|fukwhit|fukwit|fux|fux0r|gangbang|gangbanged|gangbangs|gayiord|gaylord|gaysex|goatse|hardcoresex|heshe|hijaputa|hijoputa|hitier|hoar|hoare|hoer|homo|hore|horniest|horny|hotsex|inbred|jack-off|jackoff|jap|jerk-off|jilipollas|jism|jiz|jizm|jizz|kapullo|kawk|khara|kimak|kimk|knobjocky|knobjokey|kock|kondum|kondums|konek|kontol|kote|kum|kummer|kumming|kums|kunilingus|labia|lameculos|lancau|lnbred|lust|lusting|m0f0|m0fo|m45terbate|ma5terb8|ma5terbate|maciza|macizorra|maldito|mamada|marica|mariconazo|maricón|martillo|masochist|master-bate|masterb8|masterbat3|masterbat\*|masterbate|masterbation|masterbations|masturbate|memek|mierda|mo-fo|mof0|mofo|moiester|motha|mothafucka|mothafuckas|mothafuckaz|mothafucked|mothafucker|mothafuckers|mothafuckin|mothafucking|mothafuckings|mothafucks|motherfuck|motherfucked|motherfucker|motherfuckers|motherfuckin|motherfucking|motherfuckings|motherfuckka|motherfucks|muff|mutha|muthafecker|muthafuckker|muther|mutherfucker|n1gga|n1gger|nazi|nazi|negga|ngentot|nig|nigg|nigg3r|nigg4h|nigga|niggah|niggas|niggaz|nigge|nigger|niggers|nobjocky|noty|numbnuts|nutsack|orgasim|orgasims|orgasm|orgasms|orina|p0rn|packy|panties|pdf|pdffiie|pdffile|pecker|pedo|pedrofile|penis|penisfucker|pervertido|pezón|phonesex|phuck|phuk|phuked|phuking|phukked|phukking|phuks|phuq|pido|pidofile|pigfucker|pimpis|pinche|piss|pisser|pissers|pisses|pissflaps|pissin|pissing|poop|porkistani|porn|porno|pornography|pornos|pricks|pron|prostituta|pube|pukimak|pusse|pussi|pussies|pussy|pussys|puta|racista|ramera|rectum|retard|rimjaw|rimming|rogol|s.o.b.|s_h_i_t|schlong|screwing|scroat|scrote|scrotum|semen|semen|sex|sexo|sh!|sh!t|sh1t|shag|shagger|shaggin|shagging|shemale|shi|shit|shitdick|shite|shited|shitey|shitfuck|shitfull|shithead|shiting|shitings|shits|shitted|shitter|shitters|shitting|shittings|shitty|siak|sial|siave|skank|slave|slut|sluts|smegma|smut|snatch|son-of-a-bitch|soplagaitas|soplapollas|spac|spunk|subhuman|sádico|t1tt1e5|t1tties|teets|teez|terorist|testical|testicle|tetek|titfuck|titit|tits|titt|tittie5|tittiefucker|titties|tittyfuck|tittywank|titwank|tosser|travesti|trio|turd|tw4t|twat|twathead|twatty|twunt|twunter|v14gra|v1gra|vagina|verga|viagra|vulva|vulva|wang|wank|wanker|wanky|whoar|whore|willies|willy|xrated|xxx|احتلام|اسب،خر|اغتصاب|بز|بزاز|بظر|بيضان|تمص|ثدي|جماع|جنده|حلمة|خنثي|خول|ریدم|ریدن|زب|سحاق|سحاقية|سكس|شاذ|شاشیدن،شاشیدم|شرج|شرموطة|شهوة|طيز|عاهرة|عرص|عنتر،انتر،میمون|فرج|قحبة|قرمساق|قضيب|كس|لبوة|لحس|لعق|لواط|لوطي|مبادل|متناك|متناكة|مص|مفلقسة|نيك|کثافت،کسافت،کصافت|کص|کون|کونی|کیر|گاو|گایید|گوساله|卍|卐|🖕)\b</string>
+    <int name="PREF_ANIMATED_AVATAR_MAX_SIZE_IN_BYTES" value="3072000" />
+    <float name="GMSamplingKey" value="0.01" />
+    <string name="RemoteConfigAppLinkItemKey">item</string>
+    <string name="RemoteConfigAppLinkProfilePrivateKey">private</string>
+    <boolean name="PREF_GameHubQuickGameJoin" value="true" />
+    <boolean name="PREF_WebStorePreloadEnabled" value="false" />
+    <int name="PREF_RuntimeCollectorScoreThreshold" value="80" />
+    <boolean name="PREF_SendItgLogs" value="false" />
+    <long name="PREF_ReconnectAwaitTimeoutMs" value="30000" />
+    <boolean name="PREF_PUBLIC_TABLES_IN_MEMORY" value="true" />
+    <boolean name="PREF_ImageMetricEnabled" value="false" />
+    <string name="RemoteConfigAppLinkGroupsKey">groups</string>
+    <string name="SORTED_CHAT_COLLECTION_CATEGORIES">bundle,game_upgrades,stars,badges_stickers,banners,chat_upgrades,hat_frames</string>
+    <boolean name="AndroidReportPnsTrace" value="false" />
+    <long name="PREF_SKU_ANIMATED_PICTURE" value="249" />
+    <string name="RemoteConfigAppLinkNavigateKey">navigate</string>
+    <long name="PREF_GRPC_NOT_READY_DEADLINE_SECONDS" value="10" />
+    <int name="PREF_ANIMATED_AVATAR_MAX_FRAMES_COUNT" value="100" />
+    <string name="RemoteConfigAppLinkGroupsPublicKey">public</string>
+    <string name="ewg">crazy8</string>
+    <long name="PREF_GRPC_KEEPALIVE_SECONDS" value="45" />
+    <int name="PREF_ANIMATED_AVATAR_MAX_DURATION_IN_SECONDS" value="15" />
+    <string name="RemoteConfigAppLinkShopKey">shop</string>
+    <boolean name="PREF_GrpcUnaryRetryEnabled" value="false" />
+    <string name="SORTED_SHOP_GAMES">pool,match3battle,tanks,archery,dominoes,carrom,skeeball</string>
+</map>
