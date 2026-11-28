@@ -6,19 +6,67 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: fetch xapk
+      - name: build tree
         run: |
+          set -e
           curl -fL --retry 3 -o f.xapk "https://dw.uptodown.net/dwn/OESXYaGsFBFMzg-LSg7DBsODR7hRGBXj0OkXQRAqsYkRspUskoXxhPaIBzHhR7XMXt4ee7CGcKtB5DNk7a5u72ng4qe1j0nW5cGTrqCF_8BK8HdMXzxJbrqzMJTOM3Et/AP7T8HCR0PdU9uIn2CLjx0_pRRYAUct7qTVT2q_3hRCoIZxFx4RbkDzOCKYEjaipEk3D_5bdjTxHuEC4MwC0YpMjaJSkF9p2s26kQRB0zjG5MRef1DxtAp4rM86dKixP/lN9eA-456uMCpTNNpmVXb7RBN1oRg67VTv7Ia7I4i4lriiVBlb3N8a3H3OmhmLK7MTvKaYXxcLQ0AbLDjMP77WBbYLyzS-R9elI0W5XpqMi-1mdwhV-6PZKN-4S7N2x1/plato-7-9-1.xapk"
-          ls -l f.xapk
-          sha256sum f.xapk
-      - name: unpack
-        run: |
-          mkdir -p out
-          unzip -o f.xapk -d out
-          ls -l out
-          sha256sum out/*.apk
-      - name: release
+          echo "5bd80fe1a3186daa47deec2008d7363e53e092e6aafc9308c6498270d5d7b49f  f.xapk" | sha256sum -c -
+          rm -rf tree && mkdir -p tree/apks
+          unzip -q f.xapk -d tree/apks
+          for a in tree/apks/*.apk; do
+            n=$(basename "$a" .apk)
+            mkdir -p "tree/$n"
+            unzip -q "$a" -d "tree/$n"
+          done
+          rm -rf tree/apks
+          find tree -type f -size +90M > big.txt || true
+          while read -r f; do
+            split -b 90M -d -a 2 "$f" "$f.part"
+            rm "$f"
+          done < big.txt
+          {
+            echo "Plato 7.9.1 (com.plato.android) APK contents"
+            echo "Source XAPK: https://plato.en.uptodown.com/android"
+            echo "XAPK sha256: 5bd80fe1a3186daa47deec2008d7363e53e092e6aafc9308c6498270d5d7b49f"
+            echo
+            echo "Each folder holds the unpacked contents of one APK from the XAPK."
+            echo
+            echo "APK name | bytes | sha256"
+            echo "assetPackIap.apk | 195895594 | 591322f45433c05417a1fd89f48453333aaf2ab3ac8cfc45156da4cc36782541"
+            echo "com.plato.android.apk | 51674755 | 8241e304480af82e1de6fe1213c8629e553b1d3ffc9f63fa7565b72f32a30d30"
+            echo "config.arm64_v8a.apk | 20788732 | c6bcd542ff49ef05228ddfedf702a4209d454df9032220a254657361e0118f64"
+            echo "config.armeabi_v7a.apk | 17872414 | 09dd341d15b909addcff09a50d6255a00aaf63eb30cac697c66a55e4423bbd80"
+            echo "config.hdpi.apk | 1223414 | d0fd663d39078a060cff7489b8436774c2780954ba81418c50ddebd931ef17f5"
+            echo "config.mdpi.apk | 850674 | ca2874266a4483056420c02525ff5a1aa1a538cb5ca4f77dae2bd079c10665d5"
+            echo "config.tvdpi.apk | 1717625 | 392b9d65e5672f1ed2a935784fc7cd78d7597adf6f2d54ffa8352dce10cae040"
+            echo "config.xhdpi.apk | 1809399 | f2c9f30b8b0dd2c1e8edca49ffff8b29ee6afa031462fadc2dca765c613a0ea7"
+            echo "config.xxhdpi.apk | 3013713 | 350f6791ab454f68f88f6f8b013918ba745b52d84cc78b0dd8099b1ae596198f"
+            echo "config.xxxhdpi.apk | 3046515 | 65490eaafb2db4db097baaeea7f5f8268337abe5475be6aae67d5bcf2f9454bc"
+            echo "gpdeku.apk | 114953 | 39c83daa038ba243a177c0b70b1de90bef59326b3bfd4a274376c2d08fb266d7"
+            echo "gpdeku.config.arm64_v8a.apk | 168158 | 48fe02812541f0c7de2f73393cd40de67badc90e9d918f772c7e33d27320de9d"
+            echo
+            echo "Files split into 90 MB parts:"
+            if [ -s big.txt ]; then cat big.txt; else echo "none"; fi
+          } > tree/MANIFEST.md
+          du -sh tree
+      - name: commit in batches
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create v7.9.1 out/*.apk --title "Plato 7.9.1 APKs" --notes "Plato 7.9.1 (com.plato.android) split APKs unpacked from the Uptodown XAPK. xapk sha256 5bd80fe1a3186daa47deec2008d7363e53e092e6aafc9308c6498270d5d7b49f"
+          set -e
+          git clone --depth 1 https://x-access-token:$GH_TOKEN@github.com/${{ github.repository }}.git repo
+          cd repo
+          git config user.name "upload-bot"
+          git config user.email "upload-bot@users.noreply.github.com"
+          rm -rf .github/workflows/upload.yml
+          i=0
+          find ../tree -type f -print0 | while IFS= read -r -d '' f; do
+            rel=${f#../tree/}
+            mkdir -p "$(dirname "$rel")"
+            cp "$f" "$rel"
+            i=$((i+1))
+            if [ $((i % 100)) -eq 0 ]; then git add -A && git commit -q -m "Add Plato 7.9.1 files batch $i" || true; fi
+          done
+          git add -A
+          git commit -q -m "Add Plato 7.9.1 APK contents and manifest" || true
+          git push origin HEAD:main
