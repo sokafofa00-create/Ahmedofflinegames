@@ -1,0 +1,10 @@
+{
+  "id": "xo",
+  "version": 1,
+  "name": { "en": "Tic-Tac-Toe", "ar": "إكس أو" },
+  "minPlayers": 2,
+  "maxPlayers": 2,
+  "bot": true,
+  "entry": "main.js",
+  "dictionary": "dictionary.json"
+}

@@ -1,0 +1,42 @@
+{
+  "en": {
+    "tab_home": "Home", "tab_games": "Games", "tab_rooms": "Rooms", "tab_people": "People", "tab_settings": "Settings",
+    "hello": "Hello, %s", "offline_note": "Offline mode: no internet is used. Play with people on the same Wi-Fi or hotspot.",
+    "your_address": "Your address on this network", "no_network": "Not connected to a local network",
+    "quick_bot": "Play vs bot", "quick_host": "Host a room",
+    "games_title": "Installed games", "players_range": "Players: %s", "play_bot": "Play vs bot", "host_lan": "Host a room",
+    "no_games": "No games installed",
+    "host_title": "Host a room", "room_name": "Room name", "game": "Game", "host_btn": "Host",
+    "found_rooms": "Rooms found nearby", "searching": "Searching the local network...", "join": "Join",
+    "join_manual": "Join by address", "address_hint": "IP address (192.168.1.5 or 192.168.1.5:47821)",
+    "lobby_room": "Room: %s", "lobby_players": "Players", "lobby_you": "(you)", "start": "Start game", "leave": "Leave",
+    "waiting_host": "Waiting for the host to start...", "need_players": "Waiting for more players...",
+    "share_ip": "Others can join with: %s",
+    "full": "The room is full or already started", "connect_failed": "Could not connect", "closed": "The room was closed",
+    "people_title": "Players on this device's network", "you": "You", "in_room": "In your room", "last_seen": "Last seen %s", "no_people": "No players yet. Join a room to meet people.",
+    "settings_name": "Player name", "save": "Save", "language": "Language", "about": "About",
+    "about_text": "NoData %s. Works on the local network only. No accounts, no cloud, no analytics.",
+    "reinstall": "Reinstall bundled games", "clear_people": "Clear player history", "done": "Done", "saved": "Saved",
+    "exit": "Exit"
+  },
+  "ar": {
+    "tab_home": "الرئيسية", "tab_games": "الألعاب", "tab_rooms": "الغرف", "tab_people": "اللاعبون", "tab_settings": "الإعدادات",
+    "hello": "أهلاً، %s", "offline_note": "وضع بدون إنترنت: لا يتم استخدام الإنترنت. العب مع من هم على نفس الواي فاي أو نقطة الاتصال.",
+    "your_address": "عنوانك على هذه الشبكة", "no_network": "غير متصل بشبكة محلية",
+    "quick_bot": "العب ضد الروبوت", "quick_host": "أنشئ غرفة",
+    "games_title": "الألعاب المثبتة", "players_range": "اللاعبون: %s", "play_bot": "العب ضد الروبوت", "host_lan": "أنشئ غرفة",
+    "no_games": "لا توجد ألعاب مثبتة",
+    "host_title": "إنشاء غرفة", "room_name": "اسم الغرفة", "game": "اللعبة", "host_btn": "إنشاء",
+    "found_rooms": "غرف قريبة", "searching": "جاري البحث في الشبكة المحلية...", "join": "انضم",
+    "join_manual": "الانضمام بالعنوان", "address_hint": "عنوان IP (192.168.1.5 أو 192.168.1.5:47821)",
+    "lobby_room": "الغرفة: %s", "lobby_players": "اللاعبون", "lobby_you": "(أنت)", "start": "ابدأ اللعبة", "leave": "مغادرة",
+    "waiting_host": "بانتظار المضيف ليبدأ اللعبة...", "need_players": "بانتظار لاعبين آخرين...",
+    "share_ip": "يمكن للآخرين الانضمام عبر: %s",
+    "full": "الغرفة ممتلئة أو بدأت بالفعل", "connect_failed": "تعذر الاتصال", "closed": "تم إغلاق الغرفة",
+    "people_title": "اللاعبون على شبكتك", "you": "أنت", "in_room": "في غرفتك", "last_seen": "آخر ظهور %s", "no_people": "لا يوجد لاعبون بعد. انضم إلى غرفة لتقابل الناس.",
+    "settings_name": "اسم اللاعب", "save": "حفظ", "language": "اللغة", "about": "حول",
+    "about_text": "NoData %s. يعمل على الشبكة المحلية فقط. بدون حسابات أو سحابة أو تحليلات.",
+    "reinstall": "إعادة تثبيت الألعاب المرفقة", "clear_people": "مسح سجل اللاعبين", "done": "تم", "saved": "تم الحفظ",
+    "exit": "خروج"
+  }
+}

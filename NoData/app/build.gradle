@@ -1,0 +1,70 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+
+android {
+    namespace 'com.nodata.app'
+    compileSdk 33
+
+    defaultConfig {
+        applicationId 'com.nodata.app'
+        minSdk 24
+        targetSdk 33
+        versionCode 1
+        versionName '0.1.0'
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    kotlinOptions {
+        jvmTarget = '1.8'
+    }
+    sourceSets {
+        main.assets.srcDir "$buildDir/generated/packages"
+    }
+}
+
+// Game packages: every folder under /games becomes assets/packages/<id>.zip.
+// The task also writes the SHA-256 of every file into the package manifest ("files").
+task packGames {
+    def src = file("$rootDir/games")
+    def out = file("$buildDir/generated/packages")
+    inputs.dir src
+    outputs.dir out
+    doLast {
+        delete out
+        out.mkdirs()
+        def pkgDir = new File(out, 'packages')
+        pkgDir.mkdirs()
+        src.eachDir { d ->
+            def stage = file("$buildDir/tmp/stage/${d.name}")
+            delete stage
+            copy { from d; into stage }
+            def mf = new File(stage, 'manifest.json')
+            def m = new groovy.json.JsonSlurper().parse(mf)
+            def files = new TreeMap()
+            stage.eachFileRecurse(groovy.io.FileType.FILES) { f ->
+                def rel = stage.toPath().relativize(f.toPath()).toString().replace('\\', '/')
+                if (rel != 'manifest.json') {
+                    def md = java.security.MessageDigest.getInstance('SHA-256')
+                    files[rel] = md.digest(f.bytes).encodeHex().toString()
+                }
+            }
+            m.files = files
+            mf.text = groovy.json.JsonOutput.prettyPrint(groovy.json.JsonOutput.toJson(m))
+            ant.zip(destfile: new File(pkgDir, "${m.id}.zip"), basedir: stage)
+        }
+    }
+}
+tasks.whenTaskAdded { t ->
+    if (t.name.startsWith('merge') && t.name.endsWith('Assets')) {
+        t.dependsOn packGames
+    }
+}

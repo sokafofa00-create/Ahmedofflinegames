@@ -1,0 +1,24 @@
+{
+  "en": {
+    "your_turn": "Your turn",
+    "their_turn": "Opponent's turn",
+    "you_win": "You win!",
+    "you_lose": "You lost",
+    "draw": "It's a draw",
+    "rematch": "Tap for a rematch",
+    "you_are_x": "You are X",
+    "you_are_o": "You are O",
+    "disconnected": "Opponent disconnected"
+  },
+  "ar": {
+    "your_turn": "دورك",
+    "their_turn": "دور الخصم",
+    "you_win": "فزت!",
+    "you_lose": "خسرت",
+    "draw": "تعادل",
+    "rematch": "اضغط لإعادة اللعب",
+    "you_are_x": "أنت X",
+    "you_are_o": "أنت O",
+    "disconnected": "انقطع اتصال الخصم"
+  }
+}
