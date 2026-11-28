@@ -94,3 +94,32 @@ Without the wrapper use Gradle 7.6.x. Test the sample game logic without a devic
 1. Put two phones on the same Wi-Fi (or one phone's hotspot).
 2. Phone A: Rooms, Host. Phone B: Rooms, tap the discovered room, or type the address shown on phone A.
 3. Phone A presses Start. Both open the game.
+
+## Engines (0.2.0)
+
+A game picks its engine in `manifest.json`: `"engine": "web"` (default, WebView, DOM/canvas, the original runtime)
+or `"engine": "gl"` (native). `"solo": true` marks a single-player game that has a Play button.
+
+**GL engine** (`GlGameView.kt`, `assets/runtime/engine.js`): embedded V8 (J2V8 6.2.1, open source, Maven Central)
+runs `main.js` on the GL thread, an own OpenGL ES 2 batch renderer draws the sprites the game queues.
+The same `nodata` bridge object serves both engines. There is no DOM in this engine: `main.js` uses `NoData.gfx`:
+
+| Call | Meaning |
+|---|---|
+| `gfx.clear(r,g,b)` | clear colour (0..1) |
+| `gfx.sprite(tex,x,y,w,h,rot,r,g,b,a)` | textured quad, top-left x,y in pixels, rotation in radians about the centre, colour tint |
+| `gfx.rect(x,y,w,h,r,g,b,a)` | solid rectangle |
+| `gfx.loadTexture(path)` / `NoData.fetchTexture(path)` | PNG/JPG from the package, returns a handle (a number, not a Promise) |
+| `gfx.textTexture(str,size,argb)`, `gfx.textureSize(id)`, `gfx.freeTexture(id)` | text rendered by Android into a texture |
+| `gfx.width`, `gfx.height` | surface size in pixels |
+
+Game object: `Game.start(session)`, `Game.update(dt)`, `Game.render()` (called every frame), `Game.onTouch(type,x,y)`
+(`down`/`move`/`up`), `Game.resize(w,h)`, plus the same `onMessage`/`onPlayers`/`onClosed` as the web engine.
+Existing web games (like `xo`) are unchanged and keep running in the WebView.
+
+Benchmark scene: `games/bench` (2000 bouncing sprites, tap adds 1000, FPS shown). `node tools/test-engine.js` checks the prelude and scene headlessly.
+
+## APK variants
+
+`./gradlew :app:assembleDebug` builds arm64-v8a, armeabi-v7a and x86_64 (about 30 MB because V8 is large).
+`./gradlew :app:assembleDebug -Parm64only` builds an arm64-only APK (about 11 MB), enough for almost all current phones.

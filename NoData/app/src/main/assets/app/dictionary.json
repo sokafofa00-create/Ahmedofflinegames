@@ -17,7 +17,7 @@
     "settings_name": "Player name", "save": "Save", "language": "Language", "about": "About",
     "about_text": "NoData %s. Works on the local network only. No accounts, no cloud, no analytics.",
     "reinstall": "Reinstall bundled games", "clear_people": "Clear player history", "done": "Done", "saved": "Saved",
-    "exit": "Exit"
+    "exit": "Exit", "play_solo": "Play"
   },
   "ar": {
     "tab_home": "الرئيسية", "tab_games": "الألعاب", "tab_rooms": "الغرف", "tab_people": "اللاعبون", "tab_settings": "الإعدادات",
@@ -37,6 +37,6 @@
     "settings_name": "اسم اللاعب", "save": "حفظ", "language": "اللغة", "about": "حول",
     "about_text": "NoData %s. يعمل على الشبكة المحلية فقط. بدون حسابات أو سحابة أو تحليلات.",
     "reinstall": "إعادة تثبيت الألعاب المرفقة", "clear_people": "مسح سجل اللاعبين", "done": "تم", "saved": "تم الحفظ",
-    "exit": "خروج"
+    "exit": "خروج", "play_solo": "العب"
   }
 }

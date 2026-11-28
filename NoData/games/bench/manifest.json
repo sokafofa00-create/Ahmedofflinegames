@@ -1,0 +1,11 @@
+{
+  "id": "bench",
+  "version": 1,
+  "name": { "en": "Sprite Benchmark", "ar": "اختبار الأداء" },
+  "minPlayers": 1,
+  "maxPlayers": 1,
+  "solo": true,
+  "engine": "gl",
+  "entry": "main.js",
+  "dictionary": "dictionary.json"
+}

@@ -29,6 +29,7 @@ import java.util.Locale
  */
 class GameActivity : Activity(), Lan.Listener {
     private lateinit var web: WebView
+    private var glView: GlGameView? = null
     private lateinit var info: GameInfo
     private lateinit var dict: Dict
     private var mode = "bot"
@@ -69,45 +70,59 @@ class GameActivity : Activity(), Lan.Listener {
         ).apply { setBackgroundColor(Colors.BAR); setPadding(dp(16), dp(8), dp(12), dp(8)) }
         root.addView(bar)
 
-        web = WebView(this)
-        web.setBackgroundColor(Colors.BG)
-        web.settings.apply {
-            javaScriptEnabled = true
-            domStorageEnabled = false
-            allowFileAccess = true
-            allowContentAccess = false
-            @Suppress("DEPRECATION") allowFileAccessFromFileURLs = false
-            @Suppress("DEPRECATION") allowUniversalAccessFromFileURLs = false
-            blockNetworkLoads = true
-            cacheMode = WebSettings.LOAD_NO_CACHE
-            mediaPlaybackRequiresUserGesture = false
-        }
-        web.webViewClient = object : WebViewClient() {
-            // Games are offline packages: anything that is not a local file is answered with an empty response.
-            override fun shouldInterceptRequest(view: WebView?, request: WebResourceRequest?): WebResourceResponse? {
-                val u = request?.url ?: return null
-                return if (u.scheme == "file" || u.scheme == "data") null
-                else WebResourceResponse("text/plain", "utf-8", ByteArrayInputStream(ByteArray(0)))
+        if (info.engine == "gl") {
+            try {
+                val gv = GlGameView(this, Bridge(), info)
+                glView = gv
+                root.addView(gv, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1f))
+            } catch (t: Throwable) {
+                Log.e("NoData", "GL engine unavailable: $t"); finish(); return
             }
+        } else {
+            web = WebView(this)
+            web.setBackgroundColor(Colors.BG)
+            web.settings.apply {
+                javaScriptEnabled = true
+                domStorageEnabled = false
+                allowFileAccess = true
+                allowContentAccess = false
+                @Suppress("DEPRECATION") allowFileAccessFromFileURLs = false
+                @Suppress("DEPRECATION") allowUniversalAccessFromFileURLs = false
+                blockNetworkLoads = true
+                cacheMode = WebSettings.LOAD_NO_CACHE
+                mediaPlaybackRequiresUserGesture = false
+            }
+            web.webViewClient = object : WebViewClient() {
+                // Games are offline packages: anything that is not a local file is answered with an empty response.
+                override fun shouldInterceptRequest(view: WebView?, request: WebResourceRequest?): WebResourceResponse? {
+                    val u = request?.url ?: return null
+                    return if (u.scheme == "file" || u.scheme == "data") null
+                    else WebResourceResponse("text/plain", "utf-8", ByteArrayInputStream(ByteArray(0)))
+                }
+            }
+            web.addJavascriptInterface(Bridge(), "nodata")
+            root.addView(web, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1f))
         }
-        web.addJavascriptInterface(Bridge(), "nodata")
-        root.addView(web, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1f))
         setContentView(root)
 
         if (mode == "lan") Lan.addListener(this)
-        web.loadUrl("file:///android_asset/runtime/host.html")
+        if (info.engine != "gl") web.loadUrl("file:///android_asset/runtime/host.html")
     }
 
     override fun onDestroy() {
         Lan.removeListener(this)
         if (isFinishing && mode == "lan") Lan.leave()
-        web.removeJavascriptInterface("nodata")
-        web.destroy()
+        glView?.shutdown()
+        if (::web.isInitialized) { web.removeJavascriptInterface("nodata"); web.destroy() }
         super.onDestroy()
     }
 
     // ---- network events -> game ----
+    override fun onPause() { super.onPause(); glView?.onPause() }
+    override fun onResume() { super.onResume(); glView?.onResume() }
+
     private fun js(code: String) {
+        glView?.let { it.emit(code); return }
         if (!ready) { queued.add(code); return }
         web.evaluateJavascript(code, null)
     }

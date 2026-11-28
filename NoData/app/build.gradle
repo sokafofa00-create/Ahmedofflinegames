@@ -3,6 +3,10 @@ plugins {
     id 'org.jetbrains.kotlin.android'
 }
 
+dependencies {
+    implementation 'com.eclipsesource.j2v8:j2v8:6.2.1@aar'
+}
+
 android {
     namespace 'com.nodata.app'
     compileSdk 33
@@ -11,13 +15,17 @@ android {
         applicationId 'com.nodata.app'
         minSdk 24
         targetSdk 33
-        versionCode 1
-        versionName '0.1.0'
+        versionCode 2
+        versionName '0.2.0'
+        ndk { abiFilters(*(project.hasProperty('arm64only') ? ['arm64-v8a'] : ['arm64-v8a', 'armeabi-v7a', 'x86_64'])) }
     }
     buildTypes {
         release {
             minifyEnabled false
         }
+    }
+    packagingOptions {
+        jniLibs { useLegacyPackaging = true } // compress native libs inside the APK
     }
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_1_8

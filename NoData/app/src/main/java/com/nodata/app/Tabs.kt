@@ -39,7 +39,7 @@ object HomeTab : Tab {
             label(if (ips.isEmpty()) AppDict.t("no_network") else ips.joinToString("  "), 18f, Colors.TEAL, true)
         ))
         val games = GameStore.list(this)
-        val first = games.firstOrNull { it.bot }
+        val first = games.firstOrNull { it.bot || it.solo }
         if (first != null) {
             p.addView(card(
                 label(first.title(Prefs.lang), 18f, Colors.TEXT, true),
@@ -64,11 +64,11 @@ object GamesTab : Tab {
         games.forEachIndexed { idx, g ->
             val range = if (g.minPlayers == g.maxPlayers) "${g.maxPlayers}" else "${g.minPlayers}-${g.maxPlayers}"
             val buttons = row()
-            if (g.bot) {
-                buttons.addView(button(AppDict.t("play_bot")) { GameActivity.launch(this, g.id, "bot") })
+            if (g.bot || g.solo) {
+                buttons.addView(button(AppDict.t(if (g.bot) "play_bot" else "play_solo")) { GameActivity.launch(this, g.id, "bot") })
                 buttons.addView(View(this).apply { layoutParams = LinearLayout.LayoutParams(dp(10), 1) })
             }
-            buttons.addView(button(AppDict.t("host_lan"), !g.bot) { RoomsState.gameIndex = idx; show(2) })
+            if (g.maxPlayers > 1) buttons.addView(button(AppDict.t("host_lan"), !(g.bot || g.solo)) { RoomsState.gameIndex = idx; show(2) })
             p.addView(card(
                 label(g.title(Prefs.lang), 18f, Colors.TEXT, true),
                 label(AppDict.t("players_range", range) + "   v" + g.version, 13f, Colors.MUTED),

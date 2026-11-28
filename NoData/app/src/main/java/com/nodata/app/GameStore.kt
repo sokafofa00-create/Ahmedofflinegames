@@ -11,7 +11,8 @@ import java.util.zip.ZipInputStream
 data class GameInfo(
     val id: String, val nameEn: String, val nameAr: String, val version: Int,
     val minPlayers: Int, val maxPlayers: Int, val bot: Boolean, val entry: String,
-    val dictionary: String, val files: Map<String, String>, val dir: File
+    val dictionary: String, val files: Map<String, String>, val dir: File,
+    val engine: String = "web", val solo: Boolean = false
 ) {
     fun title(lang: String) = if (lang == "ar" && nameAr.isNotEmpty()) nameAr else nameEn
 }
@@ -72,7 +73,8 @@ object GameStore {
         GameInfo(
             m.getString("id"), names.optString("en", m.getString("id")), names.optString("ar", ""),
             m.optInt("version", 1), m.optInt("minPlayers", 1), m.optInt("maxPlayers", 2), m.optBoolean("bot", false),
-            m.optString("entry", "main.js"), m.optString("dictionary", "dictionary.json"), files, mf.parentFile!!
+            m.optString("entry", "main.js"), m.optString("dictionary", "dictionary.json"), files, mf.parentFile!!,
+            m.optString("engine", "web"), m.optBoolean("solo", false)
         )
     } catch (e: Exception) { null }
 
