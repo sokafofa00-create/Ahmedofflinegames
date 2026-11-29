@@ -1,0 +1,49 @@
+name: Rename Folders
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  rename-folders:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Rename folders
+        run: |
+          rename_folder() {
+            OLD_NAME="$1"
+            NEW_NAME="$2"
+
+            # البحث عن أي مجلد بالاسم القديم وتغيير اسمه
+            find . -depth -type d -name "$OLD_NAME" -not -path "./.git/*" | while read -r dir; do
+              PARENT=$(dirname "$dir")
+              echo "Renaming: $dir -> $PARENT/$NEW_NAME"
+              git mv "$dir" "$PARENT/$NEW_NAME" 2>/dev/null || mv "$dir" "$PARENT/$NEW_NAME"
+            done
+          }
+
+          rename_folder "brawlbots_tanks" "tanks_offline"
+          rename_folder "match_monsters" "wild_animals"
+          rename_folder "pool_8ball" "Billiards"
+
+          # إعداد بيانات الكوميت
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+
+          git add -A
+
+          # التأكد من وجود تعديلات ورفعها
+          if git diff --staged --quiet; then
+            echo "تنبيه: لم يتم العثور على المجلدات المطلوبة أو تم تغييرها بالفعل."
+          else
+            git commit -m "Rename folders: brawlbots_tanks, match_monsters, pool_8ball"
+            git push origin HEAD:${{ github.ref_name }}
+            echo "تم تغيير أسماء المجلدات بنجاح!"
+          fi
